@@ -4,6 +4,7 @@
   "subtitle": "Todas las apps de andyechc en un solo source de AltStore.",
   "description": "Source unificado de AltStore con las apps de andyechc: Air Sound y Sonora. Uso personal.",
   "website": "https://andyechc.github.io/apps/",
+  "iconURL": "https://andyechc.is-a.dev/apps/assets/source-icon.png",
   "tintColor": "#7C5CFF",
   "featuredApps": [
     "com.andyechc.sonora"
