@@ -50,11 +50,11 @@
       ],
       "versions": [
         {
-          "version": "1.0.1",
-          "date": "2026-12-15T17:46:14Z",
-          "localizedDescription": "MVP de testing sin biblioteca demo: reproductor con letras embebidas, cambio de canción corregido y barras de reproducción animadas por reloj; biblioteca solo con audio real, búsqueda multi-categoría con Telegram, descargas en cola con anillo de progreso, gestión de almacenamiento con selección múltiple, importador de carpetas con metadata y artistas editables.",
+          "version": "1.0.2",
+          "date": "2026-12-15T17:58:51Z",
+          "localizedDescription": "MVP de testing sin biblioteca demo: reproductor con letras embebidas, cambio de canción corregido y barras de reproducción animadas por reloj; biblioteca solo con audio real, búsqueda multi-categoría con Telegram, descargas en cola con anillo de progreso, gestión de almacenamiento con selección múltiple, importador de carpetas con metadata y artistas editables. Incluye botones de Telegram que responden a un toque normal.",
           "downloadURL": "https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa",
-          "size": 29396854
+          "size": 29395831
         }
       ]
     }
