@@ -1,63 +1,93 @@
 {
-  "name": "Andyechc Apps",
+  "name": "andyechc",
   "identifier": "com.andyechc.apps.source",
-  "subtitle": "Todas las apps de andyechc en un solo source de AltStore.",
-  "description": "Source unificado de AltStore con las apps de andyechc: Air Sound y Sonora. Uso personal.",
-  "website": "https://andyechc.github.io/apps/",
+  "subtitle": "Apps hechas a mano para mi iPhone.",
+  "description": "Source personal de AltStore con todas mis apps: Sonora, mi reproductor de música con descargas reales por Telegram, y Air Sound, que lleva el audio de mi Mac al iPhone por Wi-Fi local. Sin nube, sin cuentas, sin relleno.",
   "iconURL": "https://andyechc.is-a.dev/apps/assets/source-icon.png",
-  "tintColor": "#7C5CFF",
+  "headerURL": "https://andyechc.is-a.dev/apps/assets/source-header.png",
+  "website": "https://andyechc.is-a.dev/apps/",
+  "tintColor": "#2DD4BF",
   "featuredApps": [
-    "com.andyechc.sonora"
+    "com.andyechc.sonora",
+    "com.andyechc.airsound.ios"
   ],
   "apps": [
-    {
-      "name": "Air Sound",
-      "bundleIdentifier": "com.andyechc.airsound.ios",
-      "developerName": "andyechc",
-      "subtitle": "Stream your Mac's system audio over Wi-Fi.",
-      "localizedDescription": "Air Sound sends your Mac's system audio to your iPhone over your local Wi-Fi. Listen on the speaker, AirPods, Bluetooth, or AirPlay. No accounts, no cloud, no cables.",
-      "iconURL": "https://andyechc.is-a.dev/air-sound/assets/icon-1024.png",
-      "tintColor": "#0090e9",
-      "minOSVersion": "17.0",
-      "screenshotURLs": [
-        "https://andyechc.is-a.dev/air-sound/assets/ios-playing-light.png",
-        "https://andyechc.is-a.dev/air-sound/assets/ios-discovery-light.png"
-      ],
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-10-29T15:37:23Z",
-          "localizedDescription": "First release. Menu bar Mac app, automatic iPhone discovery, Connect by IP fallback, background playback.",
-          "downloadURL": "https://github.com/andyechc/air-sound/releases/latest/download/AirSound-unsigned.ipa",
-          "size": 288897
-        }
-      ]
-    },
     {
       "name": "Sonora",
       "bundleIdentifier": "com.andyechc.sonora",
       "developerName": "andyechc",
       "subtitle": "Tu música, descargada desde Telegram.",
-      "localizedDescription": "Sonora es un reproductor de música personal estilo Apple Music: buscá canciones, álbumes, artistas y listas con el bot de Telegram @DeezLoadApp, descargá MP3 a tu biblioteca local (una descarga a la vez), mirá las letras embebidas en los archivos y gestioná tu almacenamiento con borrado agrupado. Todo on-device, sin nube ni cuentas: tus archivos viven en tu iPhone y son visibles desde la app Archivos, organizados por artista y álbum. Fotos y biografías de artistas se completan solas desde APIs públicas (Deezer/Wikipedia) y podés editarlas a mano.",
-      "iconURL": "https://andyechc.github.io/apps/assets/sonora-icon.png",
+      "localizedDescription": "Sonora es un reproductor de música personal con estética Apple Music, hecho para iPhone.\n\nBuscá artistas, álbumes o canciones con el bot @DeezLoadApp en Telegram y descargá MP3 reales a tu biblioteca, con cola de descargas y progreso en vivo. Cada pista llega con carátula, álbum, año y letras embebidas.\n\nEl reproductor toma los colores de la carátula y suma cola, shuffle, repetición, AirPlay y controles remotos. Los artistas se completan con foto y biografía desde Deezer y Wikipedia, y podés editarlos a mano.\n\nTodo queda en tu iPhone y es visible desde la app Archivos. La gestión de almacenamiento te deja borrar por álbum, artista o canción.",
+      "iconURL": "https://andyechc.is-a.dev/apps/assets/sonora-icon.png",
       "tintColor": "#7C5CFF",
-      "minOSVersion": "18.0",
-      "screenshotURLs": [
-        "https://andyechc.github.io/apps/assets/player-polish-playing.png",
-        "https://andyechc.github.io/apps/assets/album-detail-collapsed.png",
-        "https://andyechc.github.io/apps/assets/album-tracks-real.png",
-        "https://andyechc.github.io/apps/assets/artist-top-real.png"
+      "category": "entertainment",
+      "screenshots": [
+        "https://andyechc.is-a.dev/apps/assets/mockups/sonora-01-reproductor.png",
+        "https://andyechc.is-a.dev/apps/assets/mockups/sonora-02-letras.png",
+        "https://andyechc.is-a.dev/apps/assets/mockups/sonora-03-biblioteca.png",
+        "https://andyechc.is-a.dev/apps/assets/mockups/sonora-04-artistas.png",
+        "https://andyechc.is-a.dev/apps/assets/mockups/sonora-05-descargas.png",
+        "https://andyechc.is-a.dev/apps/assets/mockups/sonora-06-almacenamiento.png"
       ],
       "versions": [
         {
-          "version": "1.0.2",
-          "date": "2026-12-15T17:58:51Z",
-          "localizedDescription": "MVP de testing sin biblioteca demo: reproductor con letras embebidas, cambio de canción corregido y barras de reproducción animadas por reloj; biblioteca solo con audio real, búsqueda multi-categoría con Telegram, descargas en cola con anillo de progreso, gestión de almacenamiento con selección múltiple, importador de carpetas con metadata y artistas editables. Incluye botones de Telegram que responden a un toque normal.",
+          "version": "1.0.3",
+          "buildVersion": "4",
+          "date": "2026-12-17T16:21:00Z",
+          "localizedDescription": "Sin biblioteca demo: solo audio real en tu biblioteca. Reproductor nativo con letras embebidas, colores del álbum y AirPlay; búsqueda y descargas reales por Telegram con cola y progreso; gestión de almacenamiento con selección múltiple; importación de carpetas y artistas con foto y biografía editables. Novedad 1.0.3: botones de Telegram a un toque y textos largos alineados al inicio con Reducir movimiento.",
           "downloadURL": "https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa",
-          "size": 29395831
+          "size": 29395790,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Air Sound",
+      "bundleIdentifier": "com.andyechc.airsound.ios",
+      "developerName": "andyechc",
+      "subtitle": "El audio de tu Mac, en tu iPhone por Wi-Fi.",
+      "localizedDescription": "Air Sound lleva el audio del sistema de tu Mac a tu iPhone por la red Wi-Fi local, sin cables ni cuentas.\n\nLa app del Mac captura el audio con Core Audio desde la barra de menús y lo transmite por TCP; la app del iPhone lo encuentra solo con Bonjour y lo reproduce por el parlante, AirPods, Bluetooth o AirPlay, incluso en segundo plano. Si tu red aísla dispositivos, podés conectarte por IP.",
+      "iconURL": "https://andyechc.is-a.dev/apps/assets/air-sound-icon.png",
+      "tintColor": "#0090E9",
+      "category": "utilities",
+      "screenshots": [
+        "https://andyechc.is-a.dev/apps/assets/mockups/air-sound-01-discovery.png",
+        "https://andyechc.is-a.dev/apps/assets/mockups/air-sound-02-reproductor.png",
+        "https://andyechc.is-a.dev/apps/assets/mockups/air-sound-03-mac.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-10-29T15:37:23Z",
+          "localizedDescription": "Primera versión. App de barra de menús en macOS con captura por Core Audio, descubrimiento Bonjour en la red local, reproducción en segundo plano en el iPhone con salida por AirPods, Bluetooth o AirPlay y conexión manual por IP.",
+          "downloadURL": "https://github.com/andyechc/air-sound/releases/latest/download/AirSound-unsigned.ipa",
+          "size": 288897,
+          "minOSVersion": "17.0"
         }
       ]
     }
   ],
-  "news": []
+  "news": [
+    {
+      "title": "Sonora 1.0.3, sin demo y con música real",
+      "identifier": "sonora-1-0-3",
+      "caption": "Fuera la biblioteca de demostración: Sonora arranca vacía y se llena con descargas reales de Telegram. Incluye botones de Telegram a un toque y textos largos alineados al inicio con Reducir movimiento.",
+      "date": "2026-12-17T16:21:00Z",
+      "tintColor": "#7C5CFF",
+      "imageURL": "https://andyechc.is-a.dev/apps/assets/mockups/sonora-01-reproductor.png",
+      "url": "https://andyechc.is-a.dev/apps/#sonora",
+      "appID": "com.andyechc.sonora"
+    },
+    {
+      "title": "Air Sound: el audio del Mac en tu iPhone",
+      "identifier": "air-sound-1-0",
+      "caption": "El audio del sistema de tu Mac viaja por Wi-Fi local hasta tu iPhone. Descubrimiento por Bonjour, salida por AirPods, Bluetooth o AirPlay y conexión manual por IP.",
+      "date": "2026-12-17T16:21:00Z",
+      "tintColor": "#0090E9",
+      "imageURL": "https://andyechc.is-a.dev/apps/assets/mockups/air-sound-01-discovery.png",
+      "url": "https://andyechc.is-a.dev/apps/#air-sound",
+      "appID": "com.andyechc.airsound.ios"
+    }
+  ]
 }
