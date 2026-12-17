@@ -19,7 +19,7 @@ Las IPAs van **sin firmar**: AltStore Classic las firma con tu Apple ID al insta
 
 ## Marca y assets
 
-- `assets/source-icon.png` — icono del source (1024×1024): marca æ + punto teal sobre tinta, con grilla y glow. AltStore lo recorta en círculo.
+- `assets/source-icon-v2.png` — icono del source (1024×1024): marca æ + punto teal sobre tinta, con grilla y glow. AltStore lo recorta en círculo. Usar siempre un nombre de archivo nuevo al cambiarlo: AltStore cachea imágenes por URL (la v1 blanca quedó pegada en dispositivos con el source ya agregado).
 - `assets/source-header.png` — header 3:2 (1500×1000) para el About del source (`headerURL` en `altstore.json`).
 - `assets/sonora-icon.png` y `assets/air-sound-icon.png` — iconos de apps (1024×1024).
 - `assets/mockups/` — capturas de presentación 1170×2535 (9:19.5 exacto) con datos reales de la app:

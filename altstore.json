@@ -3,7 +3,7 @@
   "identifier": "com.andyechc.apps.source",
   "subtitle": "Apps hechas a mano para mi iPhone.",
   "description": "Source personal de AltStore con todas mis apps: Sonora, mi reproductor de música con descargas reales por Telegram, y Air Sound, que lleva el audio de mi Mac al iPhone por Wi-Fi local. Sin nube, sin cuentas, sin relleno.",
-  "iconURL": "https://andyechc.is-a.dev/apps/assets/source-icon.png",
+  "iconURL": "https://andyechc.is-a.dev/apps/assets/source-icon-v2.png",
   "headerURL": "https://andyechc.is-a.dev/apps/assets/source-header.png",
   "website": "https://andyechc.is-a.dev/apps/",
   "tintColor": "#2DD4BF",
