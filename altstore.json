@@ -3,10 +3,10 @@
   "identifier": "com.andyechc.apps.source",
   "subtitle": "Apps hechas a mano para mi iPhone.",
   "description": "Source personal de AltStore con todas mis apps: Sonora, mi reproductor de música con descargas reales por Telegram, y Air Sound, que lleva el audio de mi Mac al iPhone por Wi-Fi local. Sin nube, sin cuentas, sin relleno.",
-  "iconURL": "https://andyechc.is-a.dev/apps/assets/source-icon-v2.png",
-  "headerURL": "https://andyechc.is-a.dev/apps/assets/source-header.png",
+  "iconURL": "https://andyechc.is-a.dev/apps/assets/source-icon-v3.png",
+  "headerURL": "https://andyechc.is-a.dev/apps/assets/source-header-v2.png",
   "website": "https://andyechc.is-a.dev/apps/",
-  "tintColor": "#2DD4BF",
+  "tintColor": "#346C6E",
   "featuredApps": [
     "com.andyechc.sonora",
     "com.andyechc.airsound.ios"
@@ -22,12 +22,12 @@
       "tintColor": "#7C5CFF",
       "category": "entertainment",
       "screenshots": [
-        "https://andyechc.is-a.dev/apps/assets/mockups/sonora-01-reproductor.png",
-        "https://andyechc.is-a.dev/apps/assets/mockups/sonora-02-letras.png",
-        "https://andyechc.is-a.dev/apps/assets/mockups/sonora-03-biblioteca.png",
-        "https://andyechc.is-a.dev/apps/assets/mockups/sonora-04-artistas.png",
-        "https://andyechc.is-a.dev/apps/assets/mockups/sonora-05-descargas.png",
-        "https://andyechc.is-a.dev/apps/assets/mockups/sonora-06-almacenamiento.png"
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-01-reproductor.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-02-letras.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-03-biblioteca.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-04-artistas.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-05-descargas.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-06-almacenamiento.png"
       ],
       "versions": [
         {
@@ -51,9 +51,9 @@
       "tintColor": "#0090E9",
       "category": "utilities",
       "screenshots": [
-        "https://andyechc.is-a.dev/apps/assets/mockups/air-sound-01-discovery.png",
-        "https://andyechc.is-a.dev/apps/assets/mockups/air-sound-02-reproductor.png",
-        "https://andyechc.is-a.dev/apps/assets/mockups/air-sound-03-mac.png"
+        "https://andyechc.is-a.dev/apps/assets/screenshots/air-sound-01-discovery.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/air-sound-02-reproductor.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/air-sound-03-mac.png"
       ],
       "versions": [
         {
@@ -74,8 +74,8 @@
       "identifier": "sonora-1-0-3",
       "caption": "Fuera la biblioteca de demostración: Sonora arranca vacía y se llena con descargas reales de Telegram. Incluye botones de Telegram a un toque y textos largos alineados al inicio con Reducir movimiento.",
       "date": "2026-12-17T16:21:00Z",
-      "tintColor": "#7C5CFF",
-      "imageURL": "https://andyechc.is-a.dev/apps/assets/mockups/sonora-01-reproductor.png",
+      "tintColor": "#346C6E",
+      "imageURL": "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-01-reproductor.png",
       "url": "https://andyechc.is-a.dev/apps/#sonora",
       "appID": "com.andyechc.sonora"
     },
@@ -84,8 +84,8 @@
       "identifier": "air-sound-1-0",
       "caption": "El audio del sistema de tu Mac viaja por Wi-Fi local hasta tu iPhone. Descubrimiento por Bonjour, salida por AirPods, Bluetooth o AirPlay y conexión manual por IP.",
       "date": "2026-12-17T16:21:00Z",
-      "tintColor": "#0090E9",
-      "imageURL": "https://andyechc.is-a.dev/apps/assets/mockups/air-sound-01-discovery.png",
+      "tintColor": "#346C6E",
+      "imageURL": "https://andyechc.is-a.dev/apps/assets/screenshots/air-sound-01-discovery.png",
       "url": "https://andyechc.is-a.dev/apps/#air-sound",
       "appID": "com.andyechc.airsound.ios"
     }

@@ -6,205 +6,194 @@
   <title>andyechc — Apps para mi iPhone</title>
   <meta name="description" content="Sonora y Air Sound: apps hechas a mano para mi iPhone. Source personal de AltStore.">
   <meta name="theme-color" content="#0a0a0a">
-  <link rel="icon" type="image/png" href="assets/favicon-64.png?v=2">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon-v2.png">
   <link rel="canonical" href="https://andyechc.is-a.dev/apps/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="andyechc — Apps para mi iPhone">
   <meta property="og:description" content="Sonora y Air Sound, hechas a mano. Source personal de AltStore.">
   <meta property="og:url" content="https://andyechc.is-a.dev/apps/">
-  <meta property="og:image" content="https://andyechc.is-a.dev/apps/assets/og.png">
+  <meta property="og:image" content="https://andyechc.is-a.dev/apps/assets/og-v2.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body id="top">
 
-  <header class="nav">
-    <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="andyechc — inicio">
-        <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="andyechc">
-          <text x="29" y="46" text-anchor="middle" font-size="44" fill="#f2f0ea">æ</text>
-          <circle cx="52" cy="40" r="4" fill="#2dd4bf"/>
-        </svg>
-        <span>andyechc</span>
-      </a>
-      <nav class="nav-links" aria-label="Principal">
-        <a href="#sonora">Sonora</a>
-        <a href="#air-sound">Air Sound</a>
-        <a href="#source">Cómo instalar</a>
-        <a class="btn btn-primary btn-small" href="altstore://source?url=https%3A%2F%2Fandyechc.is-a.dev%2Fapps%2Faltstore.json">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-          Agregar a AltStore
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Principal">
+      <div class="nav-inner">
+        <a href="#top" class="nav-brand" aria-label="andyechc — inicio">
+          <img src="assets/logo.svg" alt="" width="32" height="32">
+          <span class="sr-only">andyechc</span>
         </a>
-      </nav>
-    </div>
+        <ul class="nav-links">
+          <li><a href="#sonora">Sonora</a></li>
+          <li><a href="#air-sound">Air Sound</a></li>
+          <li><a href="#novedades">Novedades</a></li>
+          <li><a href="#instalar">Instalar</a></li>
+        </ul>
+        <a href="#instalar" class="nav-mobile" aria-label="Cómo instalar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8"/><path d="m8.5 12.5 3.5 3.5 3.5-3.5"/></svg>
+        </a>
+      </div>
+    </nav>
   </header>
 
-  <main>
+  <main class="site-main">
 
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
-          <span class="eyebrow">AltStore · Personal source</span>
-          <h1>Apps para<br>mi <em>iPhone</em><span class="teal">.</span></h1>
-          <p class="lead">Sonora, mi reproductor de música con descargas reales por Telegram, y Air Sound, el audio de mi Mac en el iPhone por Wi-Fi local. Hechas a mano, sin nube ni relleno.</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="altstore://source?url=https%3A%2F%2Fandyechc.is-a.dev%2Fapps%2Faltstore.json">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-              Agregar a AltStore
-            </a>
-            <button class="btn btn-ghost" type="button" data-copy="https://andyechc.is-a.dev/apps/altstore.json">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="10.5" height="10.5" rx="2.2"/><path d="M6.5 15H6A1.5 1.5 0 0 1 4.5 13.5V6A1.5 1.5 0 0 1 6 4.5h7.5A1.5 1.5 0 0 1 15 6v.5"/></svg>
-              <span>Copiar URL del source</span>
-            </button>
+    <section class="hero" aria-label="Presentación">
+      <div class="hero-inner">
+        <div class="hero-head">
+          <div class="hero-mark" aria-hidden="true"><img src="assets/logo.svg" alt=""></div>
+          <div>
+            <p class="eyebrow eyebrow-accent">Source de AltStore</p>
+            <p class="eyebrow hero-location">andyechc · iPhone</p>
           </div>
-          <p class="hero-note">¿Todavía no tenés AltStore? <a href="#source">Mirá cómo agregar el source</a>.</p>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="ring"></div>
-          <div class="tile sonora"><img src="assets/sonora-icon.png" alt=""></div>
-          <div class="tile air"><img src="assets/air-sound-icon.png" alt=""></div>
-          <div class="source-chip"><img src="assets/source-icon-v2.png" alt=""><span>andyechc</span><i></i></div>
+        <h1 class="hero-title">Apps para<br>mi iPhone.<span class="hero-italic">hechas a mano.</span></h1>
+        <div class="hero-bottom">
+          <p class="hero-desc">Sonora, mi reproductor de música con descargas reales por Telegram, y Air Sound, el audio de mi Mac en el iPhone por Wi-Fi local. Sin nube, sin cuentas, sin relleno.</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="altstore://source?url=https%3A%2F%2Fandyechc.is-a.dev%2Fapps%2Faltstore.json">Agregar a AltStore <span aria-hidden="true">→</span></a>
+            <a class="link-strong" href="#apps">Ver las apps <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <p class="hero-meta">Deslizá para explorar · 2 apps</p>
+      </div>
+    </section>
+
+    <section id="apps" aria-label="Las apps">
+      <div class="wrap apps-head">
+        <p class="eyebrow">Las apps</p>
+        <h2 class="section-title">Dos apps,<br>un mismo source.</h2>
+        <p class="section-desc">Todo lo que hay en el source. Las IPAs van sin firmar: AltStore Classic las firma con tu Apple ID al instalarlas.</p>
+      </div>
+
+      <article class="app" id="sonora" aria-labelledby="sonora-title">
+        <div class="app-inner">
+          <div class="app-grid">
+            <div class="app-text">
+              <p class="app-number" aria-hidden="true">01</p>
+              <h3 id="sonora-title">Sonora</h3>
+              <p class="app-subtitle">Tu música, descargada desde Telegram.</p>
+              <p class="app-meta">Entretenimiento · iOS 18+ · 29,4 MB · v1.0.3 (4)</p>
+              <p class="app-desc">Un reproductor completo para tu iPhone: búsqueda y descargas por Telegram en el propio dispositivo, biblioteca local con carátulas reales y un player con colores tomados de cada álbum. Todo queda en tu iPhone, visible desde la app Archivos.</p>
+              <ul class="highlights">
+                <li>Reproductor nativo con colores del álbum, cola, shuffle, repetición y AirPlay.</li>
+                <li>Letras embebidas en tus propios archivos, sin servicios externos.</li>
+                <li>Descargas reales por Telegram con TDLib en el iPhone, de a una y con progreso.</li>
+                <li>Biblioteca ordenada por artista y álbum, con carátula, año y archivos en Archivos.</li>
+                <li>Artistas con foto, biografía y populares desde Deezer y Wikipedia; editables a mano.</li>
+                <li>Gestión de almacenamiento por álbum, artista o canción, con selección múltiple y borrado real.</li>
+              </ul>
+              <div class="app-actions">
+                <a class="btn-primary" href="https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa">Descargar IPA <span aria-hidden="true">→</span></a>
+                <a class="quiet-link" href="https://github.com/andyechc/apps/releases" target="_blank" rel="noopener">Releases ↗</a>
+                <a class="quiet-link" href="altstore://source?url=https%3A%2F%2Fandyechc.is-a.dev%2Fapps%2Faltstore.json">Agregar el source ↗</a>
+              </div>
+            </div>
+            <div class="app-media">
+              <div class="shots" aria-label="Capturas de Sonora">
+                <a class="shot" href="assets/screenshots/sonora-01-reproductor.png" target="_blank" rel="noopener"><img src="assets/screenshots/sonora-01-reproductor.png" alt="Sonora: reproductor con Banditos de Slaughter to Prevail" loading="lazy"></a>
+                <a class="shot" href="assets/screenshots/sonora-02-letras.png" target="_blank" rel="noopener"><img src="assets/screenshots/sonora-02-letras.png" alt="Sonora: letras embebidas" loading="lazy"></a>
+                <a class="shot" href="assets/screenshots/sonora-03-biblioteca.png" target="_blank" rel="noopener"><img src="assets/screenshots/sonora-03-biblioteca.png" alt="Sonora: biblioteca y detalle de álbum" loading="lazy"></a>
+                <a class="shot" href="assets/screenshots/sonora-04-artistas.png" target="_blank" rel="noopener"><img src="assets/screenshots/sonora-04-artistas.png" alt="Sonora: artistas con foto y populares" loading="lazy"></a>
+                <a class="shot" href="assets/screenshots/sonora-05-descargas.png" target="_blank" rel="noopener"><img src="assets/screenshots/sonora-05-descargas.png" alt="Sonora: descargas de álbumes por Telegram" loading="lazy"></a>
+                <a class="shot" href="assets/screenshots/sonora-06-almacenamiento.png" target="_blank" rel="noopener"><img src="assets/screenshots/sonora-06-almacenamiento.png" alt="Sonora: gestión de almacenamiento" loading="lazy"></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="app flip" id="air-sound" aria-labelledby="air-sound-title">
+        <div class="app-inner">
+          <div class="app-grid">
+            <div class="app-text">
+              <p class="app-number" aria-hidden="true">02</p>
+              <h3 id="air-sound-title">Air Sound</h3>
+              <p class="app-subtitle">El audio de tu Mac, en tu iPhone por Wi-Fi.</p>
+              <p class="app-meta">Utilidades · iOS 17+ · 289 KB · v1.0 (1)</p>
+              <p class="app-desc">Air Sound captura el audio del sistema en la Mac y lo transmite directo al iPhone por la red local. La app del iPhone encuentra la Mac sola con Bonjour y lo reproduce como cualquier audio, incluso en segundo plano.</p>
+              <ul class="highlights">
+                <li>App de barra de menús en macOS con captura por Core Audio, sin drivers.</li>
+                <li>Descubrimiento automático por Bonjour en la red Wi-Fi local.</li>
+                <li>Salida por el parlante, AirPods, Bluetooth o AirPlay desde iOS.</li>
+                <li>Conexión manual por IP para redes que aíslan dispositivos.</li>
+              </ul>
+              <div class="app-actions">
+                <a class="btn-primary" href="https://github.com/andyechc/air-sound/releases/latest/download/AirSound-unsigned.ipa">Descargar IPA <span aria-hidden="true">→</span></a>
+                <a class="quiet-link" href="https://github.com/andyechc/air-sound" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+            <div class="app-media">
+              <div class="shots" aria-label="Capturas de Air Sound">
+                <a class="shot" href="assets/screenshots/air-sound-01-discovery.png" target="_blank" rel="noopener"><img src="assets/screenshots/air-sound-01-discovery.png" alt="Air Sound: descubre tu Mac en la red" loading="lazy"></a>
+                <a class="shot" href="assets/screenshots/air-sound-02-reproductor.png" target="_blank" rel="noopener"><img src="assets/screenshots/air-sound-02-reproductor.png" alt="Air Sound: reproducción en el iPhone" loading="lazy"></a>
+                <a class="shot" href="assets/screenshots/air-sound-03-mac.png" target="_blank" rel="noopener"><img src="assets/screenshots/air-sound-03-mac.png" alt="Air Sound: panel en la barra de menús del Mac" loading="lazy"></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="novedades" aria-label="Novedades">
+      <div class="wrap">
+        <p class="eyebrow">Novedades</p>
+        <h2 class="section-title">Lo último<br>de cada app.</h2>
+        <div class="news-list">
+          <article class="news-row">
+            <p class="news-date">17 dic 2026 · Sonora 1.0.3</p>
+            <div>
+              <h3>Sin demo, solo música real.</h3>
+              <p>Fuera la biblioteca de demostración: la app arranca vacía y se llena con tus descargas de Telegram o carpetas importadas. El reproductor mantiene letras embebidas, colores del álbum y AirPlay; los botones de Telegram responden a un toque normal y los textos largos se alinean al inicio con Reducir movimiento activado.</p>
+            </div>
+          </article>
+          <article class="news-row">
+            <p class="news-date">29 oct 2026 · Air Sound 1.0</p>
+            <div>
+              <h3>El audio del Mac, en el iPhone.</h3>
+              <p>Primera versión: app de barra de menús en macOS con captura por Core Audio, descubrimiento Bonjour en la red local y reproducción en segundo plano en el iPhone con salida por AirPods, Bluetooth o AirPlay. Incluye conexión manual por IP.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="apps">
+    <section class="section" id="instalar" aria-label="Cómo instalar">
       <div class="wrap">
-        <div class="section-head">
-          <span class="eyebrow">Las apps</span>
-          <h2>Dos apps, <em>una fuente</em>.</h2>
-          <p>Todo lo que hay en el source. Las IPAs van sin firmar: AltStore Classic las firma con tu Apple ID al instalarlas.</p>
-        </div>
+        <p class="eyebrow">Cómo instalar</p>
+        <h2 class="section-title">Agregá el source<br>en un minuto.</h2>
+        <p class="section-desc">Un solo source de AltStore con las dos apps. Cada actualización se publica como un release nuevo en GitHub y AltStore la detecta sola.</p>
 
-        <article class="app-card sonora" id="sonora">
-          <div class="app-head">
-            <div class="app-icon"><img src="assets/sonora-icon.png" alt="Icono de Sonora"></div>
-            <div class="app-meta">
-              <span class="eyebrow">Sonora</span>
-              <h3>Tu música, <em>descargada desde Telegram</em>.</h3>
-              <p class="tagline">Reproductor nativo estilo Apple Music. Buscá con @DeezLoadApp y bajá MP3 reales a tu biblioteca.</p>
-              <div class="badges">
-                <span class="badge">v1.0.3 · 4</span>
-                <span class="badge">iOS 18+</span>
-                <span class="badge">29,4 MB</span>
-                <span class="badge">Entretenimiento</span>
-              </div>
-            </div>
-            <div class="app-actions">
-              <a class="btn btn-sonora" href="https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5V15"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 19.5h14"/></svg>
-                Descargar IPA
-              </a>
-              <a class="btn btn-ghost" href="https://github.com/andyechc/apps/releases" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
-                Releases
-              </a>
+        <div class="source-row">
+          <div class="source-id">
+            <img src="assets/logo.svg" alt="" width="40" height="40">
+            <div>
+              <strong>andyechc</strong>
+              <code>https://andyechc.is-a.dev/apps/altstore.json</code>
             </div>
           </div>
-          <div class="app-body">
-            <p>Un reproductor completo para tu iPhone: búsqueda y descargas por Telegram en el propio dispositivo, biblioteca local con carátulas reales y un player con colores tomados de cada álbum. Todo queda en tu iPhone, visible desde la app Archivos.</p>
-            <ul class="features">
-              <li>Reproductor nativo con colores del álbum, cola, shuffle, repetición y AirPlay.</li>
-              <li>Letras embebidas en tus propios archivos, sin servicios externos.</li>
-              <li>Descargas reales por Telegram con TDLib en el iPhone, de a una y con progreso.</li>
-              <li>Biblioteca ordenada por artista y álbum, con carátula, año y archivos en Archivos.</li>
-              <li>Artistas con foto, biografía y populares desde Deezer y Wikipedia; editables a mano.</li>
-              <li>Gestión de almacenamiento por álbum, artista o canción, con selección múltiple y borrado real.</li>
-            </ul>
-            <div class="shots" aria-label="Capturas de Sonora">
-              <a class="shot" href="assets/mockups/sonora-01-reproductor.png" target="_blank" rel="noopener"><img src="assets/mockups/sonora-01-reproductor.png" alt="Sonora: reproductor con Banditos de Slaughter to Prevail" loading="lazy"></a>
-              <a class="shot" href="assets/mockups/sonora-02-letras.png" target="_blank" rel="noopener"><img src="assets/mockups/sonora-02-letras.png" alt="Sonora: letras embebidas" loading="lazy"></a>
-              <a class="shot" href="assets/mockups/sonora-03-biblioteca.png" target="_blank" rel="noopener"><img src="assets/mockups/sonora-03-biblioteca.png" alt="Sonora: biblioteca y detalle de álbum" loading="lazy"></a>
-              <a class="shot" href="assets/mockups/sonora-04-artistas.png" target="_blank" rel="noopener"><img src="assets/mockups/sonora-04-artistas.png" alt="Sonora: artistas con foto y populares" loading="lazy"></a>
-              <a class="shot" href="assets/mockups/sonora-05-descargas.png" target="_blank" rel="noopener"><img src="assets/mockups/sonora-05-descargas.png" alt="Sonora: descargas de álbumes por Telegram" loading="lazy"></a>
-              <a class="shot" href="assets/mockups/sonora-06-almacenamiento.png" target="_blank" rel="noopener"><img src="assets/mockups/sonora-06-almacenamiento.png" alt="Sonora: gestión de almacenamiento" loading="lazy"></a>
-            </div>
-            <p class="shots-hint">Capturas de la app · Deslizá para ver todas →</p>
-          </div>
-        </article>
-
-        <article class="app-card air" id="air-sound">
-          <div class="app-head">
-            <div class="app-icon"><img src="assets/air-sound-icon.png" alt="Icono de Air Sound"></div>
-            <div class="app-meta">
-              <span class="eyebrow">Air Sound</span>
-              <h3>El audio de tu Mac, <em>en tu iPhone por Wi-Fi</em>.</h3>
-              <p class="tagline">Escuchá lo que suena en la Mac en el parlante, AirPods, Bluetooth o AirPlay. Sin cables ni cuentas.</p>
-              <div class="badges">
-                <span class="badge">v1.0 · 1</span>
-                <span class="badge">iOS 17+</span>
-                <span class="badge">289 KB</span>
-                <span class="badge">Utilidades</span>
-              </div>
-            </div>
-            <div class="app-actions">
-              <a class="btn btn-air" href="https://github.com/andyechc/air-sound/releases/latest/download/AirSound-unsigned.ipa">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5V15"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 19.5h14"/></svg>
-                Descargar IPA
-              </a>
-              <a class="btn btn-ghost" href="https://github.com/andyechc/air-sound" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
-                GitHub
-              </a>
-            </div>
-          </div>
-          <div class="app-body">
-            <p>Air Sound captura el audio del sistema en la Mac y lo transmite directo al iPhone por la red local. La app del iPhone encuentra la Mac sola con Bonjour y lo reproduce como cualquier audio, incluso en segundo plano.</p>
-            <ul class="features">
-              <li>App de barra de menús en macOS con captura por Core Audio, sin drivers.</li>
-              <li>Descubrimiento automático por Bonjour en la red Wi-Fi local.</li>
-              <li>Salida por el parlante, AirPods, Bluetooth o AirPlay desde iOS.</li>
-              <li>Conexión manual por IP para redes que aíslan dispositivos.</li>
-            </ul>
-            <div class="shots" aria-label="Capturas de Air Sound">
-              <a class="shot" href="assets/mockups/air-sound-01-discovery.png" target="_blank" rel="noopener"><img src="assets/mockups/air-sound-01-discovery.png" alt="Air Sound: descubre tu Mac en la red" loading="lazy"></a>
-              <a class="shot" href="assets/mockups/air-sound-02-reproductor.png" target="_blank" rel="noopener"><img src="assets/mockups/air-sound-02-reproductor.png" alt="Air Sound: reproducción en el iPhone" loading="lazy"></a>
-              <a class="shot" href="assets/mockups/air-sound-03-mac.png" target="_blank" rel="noopener"><img src="assets/mockups/air-sound-03-mac.png" alt="Air Sound: panel en la barra de menús del Mac" loading="lazy"></a>
-            </div>
-            <p class="shots-hint">Capturas de la app · Deslizá para ver todas →</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="source">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="eyebrow">Cómo funciona</span>
-          <h2>Agregá el source <em>en un minuto</em>.</h2>
-          <p>Un solo source de AltStore con las dos apps. Cada actualización se publica como un release nuevo en GitHub y AltStore la detecta sola.</p>
-        </div>
-
-        <div class="source-box">
-          <img src="assets/source-icon-v2.png" alt="">
-          <div class="info">
-            <strong>andyechc</strong>
-            <span>Source personal de AltStore · 2 apps</span>
-            <code>https://andyechc.is-a.dev/apps/altstore.json</code>
-          </div>
-          <div class="actions">
-            <a class="btn btn-primary" href="altstore://source?url=https%3A%2F%2Fandyechc.is-a.dev%2Fapps%2Faltstore.json">Abrir en AltStore</a>
-            <button class="btn btn-ghost" type="button" data-copy="https://andyechc.is-a.dev/apps/altstore.json">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="10.5" height="10.5" rx="2.2"/><path d="M6.5 15H6A1.5 1.5 0 0 1 4.5 13.5V6A1.5 1.5 0 0 1 6 4.5h7.5A1.5 1.5 0 0 1 15 6v.5"/></svg>
-              <span>Copiar</span>
-            </button>
+          <div class="source-actions">
+            <a class="btn-primary" href="altstore://source?url=https%3A%2F%2Fandyechc.is-a.dev%2Fapps%2Faltstore.json">Abrir en AltStore <span aria-hidden="true">→</span></a>
+            <button class="quiet-link copy-btn" type="button" data-copy="https://andyechc.is-a.dev/apps/altstore.json">Copiar URL</button>
           </div>
         </div>
 
         <div class="steps">
           <div class="step">
-            <span class="num">01</span>
+            <p class="step-num">01</p>
             <h3>Instalá AltStore Classic</h3>
             <p>Necesitás AltServer en tu Mac y AltStore en el iPhone. Es la vía para instalar apps sin firmar con tu Apple ID.</p>
           </div>
           <div class="step">
-            <span class="num">02</span>
+            <p class="step-num">02</p>
             <h3>Sumá el source</h3>
             <p>Tocá <strong>Abrir en AltStore</strong> o entrá a <code>Sources → +</code> y pegá la URL del source.</p>
           </div>
           <div class="step">
-            <span class="num">03</span>
+            <p class="step-num">03</p>
             <h3>Instalá Sonora o Air Sound</h3>
             <p>Bajá la última versión desde el source. AltStore firma la IPA con tu cuenta y la mantiene actualizada.</p>
           </div>
@@ -212,62 +201,37 @@
       </div>
     </section>
 
-    <section class="section" id="notas">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="eyebrow">Novedades</span>
-          <h2>Lo último de <em>cada app</em>.</h2>
-        </div>
-        <div class="notes">
-          <article class="note sonora">
-            <div class="top"><span class="app-label"><i></i>Sonora</span><time datetime="2026-12-17">17 dic 2026 · v1.0.3</time></div>
-            <h3>Sin demo, solo música real.</h3>
-            <p>Fuera la biblioteca de demostración: la app arranca vacía y se llena con tus descargas de Telegram o carpetas importadas. El reproductor mantiene letras embebidas, colores del álbum y AirPlay; los botones de Telegram responden a un toque normal y los textos largos se alinean al inicio con Reducir movimiento activado.</p>
-          </article>
-          <article class="note air">
-            <div class="top"><span class="app-label"><i></i>Air Sound</span><time datetime="2026-10-29">29 oct 2026 · v1.0</time></div>
-            <h3>El audio del Mac, en el iPhone.</h3>
-            <p>Primera versión: app de barra de menús en macOS con captura por Core Audio, descubrimiento Bonjour en la red local y reproducción en segundo plano en el iPhone con salida por AirPods, Bluetooth o AirPlay. Incluye conexión manual por IP.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
   </main>
 
-  <footer class="footer">
-    <div class="wrap footer-inner">
+  <footer class="site-footer">
+    <div class="footer-inner">
       <div>
-        <a class="brand" href="#top" aria-label="andyechc — inicio">
-          <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="andyechc">
-            <text x="29" y="46" text-anchor="middle" font-size="44" fill="#f2f0ea">æ</text>
-            <circle cx="52" cy="40" r="4" fill="#2dd4bf"/>
-          </svg>
-          <span>andyechc</span>
-        </a>
-        <p>Hecho a mano para mi iPhone. Sin nube, sin cuentas, sin relleno.</p>
+        <img src="assets/logo.svg" alt="andyechc" width="40" height="40">
+        <p class="footer-message">Hecho a mano para mi iPhone.</p>
+        <p class="footer-copy">© 2026 andyechc</p>
       </div>
-      <nav class="footer-links" aria-label="Enlaces">
-        <a href="https://github.com/andyechc/apps" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://github.com/andyechc/air-sound" target="_blank" rel="noopener">Air Sound</a>
-        <a href="https://andyechc.is-a.dev/" target="_blank" rel="noopener">Portfolio</a>
-        <a href="altstore://source?url=https%3A%2F%2Fandyechc.is-a.dev%2Fapps%2Faltstore.json">Source</a>
-      </nav>
+      <div class="footer-links">
+        <ul>
+          <li><a class="quiet-link" href="https://github.com/andyechc/apps" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a class="quiet-link" href="https://github.com/andyechc/air-sound" target="_blank" rel="noopener noreferrer">Air Sound</a></li>
+          <li><a class="quiet-link" href="https://andyechc.is-a.dev/" target="_blank" rel="noopener noreferrer">Portfolio</a></li>
+          <li><a class="quiet-link" href="altstore://source?url=https%3A%2F%2Fandyechc.is-a.dev%2Fapps%2Faltstore.json">Source</a></li>
+        </ul>
+      </div>
     </div>
   </footer>
 
   <script>
-    document.querySelectorAll('[data-copy]').forEach(function (btn) {
-      var label = btn.querySelector('span');
-      var original = label ? label.textContent : '';
+    document.querySelectorAll('.copy-btn').forEach(function (btn) {
+      var original = btn.textContent;
       btn.addEventListener('click', function () {
         var text = btn.getAttribute('data-copy');
         var done = function () {
-          if (label) label.textContent = '¡Copiado!';
+          btn.textContent = '¡Copiado!';
           btn.classList.add('copied');
           clearTimeout(btn._t);
           btn._t = setTimeout(function () {
-            if (label) label.textContent = original;
+            btn.textContent = original;
             btn.classList.remove('copied');
           }, 1800);
         };
