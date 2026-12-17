@@ -17,7 +17,7 @@
       "bundleIdentifier": "com.andyechc.sonora",
       "developerName": "andyechc",
       "subtitle": "Tu música, descargada desde Telegram.",
-      "localizedDescription": "Sonora es un reproductor de música personal con estética Apple Music, hecho para iPhone.\n\nBuscá artistas, álbumes o canciones con el bot @DeezLoadApp en Telegram y descargá MP3 reales a tu biblioteca, con cola de descargas y progreso en vivo. Cada pista llega con carátula, álbum, año y letras embebidas.\n\nEl reproductor toma los colores de la carátula y suma cola, shuffle, repetición, AirPlay y controles remotos. Los artistas se completan con foto y biografía desde Deezer y Wikipedia, y podés editarlos a mano.\n\nTodo queda en tu iPhone y es visible desde la app Archivos. La gestión de almacenamiento te deja borrar por álbum, artista o canción.",
+      "localizedDescription": "Sonora es un reproductor de música personal con estética Apple Music, hecho para iPhone.\n\nBuscá artistas, álbumes o canciones con el bot @DeezLoadApp en Telegram y descargá MP3 reales a tu biblioteca, con cola de descargas y progreso en vivo. Cada pista llega con carátula, álbum, año y letras embebidas.\n\nEl reproductor toma los colores de la carátula y suma cola, shuffle, repetición, AirPlay y controles remotos. Los artistas se completan con foto y biografía desde Deezer y Wikipedia, y podés editarlos a mano.\n\nSi una canción no trae letra embebida, podés descargarla desde la hoja de letra (busca en LRCLIB con respaldo en lyrics.ovh) y queda guardada en los metadatos de la canción.\n\nTodo queda en tu iPhone y es visible desde la app Archivos. La gestión de almacenamiento te deja borrar por álbum, artista o canción.",
       "iconURL": "https://andyechc.is-a.dev/apps/assets/sonora-icon.png",
       "tintColor": "#7C5CFF",
       "category": "entertainment",
@@ -31,12 +31,12 @@
       ],
       "versions": [
         {
-          "version": "1.0.3",
-          "buildVersion": "4",
-          "date": "2026-12-17T16:21:00Z",
-          "localizedDescription": "Sin biblioteca demo: solo audio real en tu biblioteca. Reproductor nativo con letras embebidas, colores del álbum y AirPlay; búsqueda y descargas reales por Telegram con cola y progreso; gestión de almacenamiento con selección múltiple; importación de carpetas y artistas con foto y biografía editables. Novedad 1.0.3: botones de Telegram a un toque y textos largos alineados al inicio con Reducir movimiento.",
+          "version": "1.0.4",
+          "buildVersion": "5",
+          "date": "2026-12-17T22:11:39Z",
+          "localizedDescription": "Nuevo botón «Descargar letra» en canciones sin letra embebida: la busca en LRCLIB (con respaldo en lyrics.ovh), la convierte a texto plano si viene sincronizada y la guarda en los metadatos de la canción para verla sin conexión. Incluye el reproductor nativo, descargas reales por Telegram, biblioteca local, gestión de almacenamiento y artistas editables.",
           "downloadURL": "https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa",
-          "size": 29395790,
+          "size": 29441800,
           "minOSVersion": "18.0"
         }
       ]
@@ -70,10 +70,10 @@
   ],
   "news": [
     {
-      "title": "Sonora 1.0.3, sin demo y con música real",
-      "identifier": "sonora-1-0-3",
-      "caption": "Fuera la biblioteca de demostración: Sonora arranca vacía y se llena con descargas reales de Telegram. Incluye botones de Telegram a un toque y textos largos alineados al inicio con Reducir movimiento.",
-      "date": "2026-12-17T16:21:00Z",
+      "title": "Sonora 1.0.4: letras descargables",
+      "identifier": "sonora-1-0-4",
+      "caption": "¿La canción no trae letra embebida? Tocá «Descargar letra»: Sonora la busca en LRCLIB (o lyrics.ovh), la guarda en los metadatos de la canción y la muestra al instante, también sin conexión.",
+      "date": "2026-12-17T22:11:39Z",
       "tintColor": "#346C6E",
       "imageURL": "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-01-reproductor.png",
       "url": "https://andyechc.is-a.dev/apps/#sonora",

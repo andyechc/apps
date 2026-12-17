@@ -12,7 +12,7 @@ En AltStore/SideStore: Sources (+) → pegá la URL → Add.
 
 | App | Bundle ID | Versión | Categoría | IPA |
 |---|---|---|---|---|
-| Sonora | `com.andyechc.sonora` | 1.0.3 (4) | entertainment | [Sonora-unsigned.ipa](https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa) |
+| Sonora | `com.andyechc.sonora` | 1.0.4 (5) | entertainment | [Sonora-unsigned.ipa](https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa) |
 | Air Sound | `com.andyechc.airsound.ios` | 1.0 (1) | utilities | [AirSound-unsigned.ipa](https://github.com/andyechc/air-sound/releases/latest/download/AirSound-unsigned.ipa) |
 
 Las IPAs van **sin firmar**: AltStore Classic las firma con tu Apple ID al instalar. El nombre del asset es fijo (`Sonora-unsigned.ipa`, `AirSound-unsigned.ipa`); al publicar un release nuevo con el mismo nombre, `releases/latest/download/...` y las actualizaciones del source siguen funcionando sin tocar URLs.
@@ -62,8 +62,8 @@ ditto .build-unsigned/Build/Products/Release-iphoneos/Sonora.app dist/Payload/So
 2. Publicar el release en este repo con el asset de nombre fijo:
 
 ```bash
-gh release create v1.0.3 ../sonora/dist/Sonora-unsigned.ipa -R andyechc/apps \
-  -t "Sonora 1.0.3" -n "Notas de la versión…"
+gh release create v1.0.4 ../sonora/dist/Sonora-unsigned.ipa -R andyechc/apps \
+  -t "Sonora 1.0.4" -n "Notas de la versión…"
 ```
 
 3. Actualizar en `altstore.json`: `version` (igual a `CFBundleShortVersionString`), `buildVersion` (`CFBundleVersion`), `date`, `size` (bytes exactos de la IPA), `localizedDescription` y, si cambian, `screenshots`. Commit y push a `main`.
