@@ -1,6 +1,8 @@
 # andyechc apps — Source de AltStore
 
-Source personal de AltStore con las apps de andyechc, siguiendo los guidelines de diseño del portfolio (`andyechc.github.io`).
+Source personal de AltStore con las apps de andyechc: **Sonora**, **Air Sound** y **BatMonitor**.
+
+La **web y el resumen de apps** siguen los guidelines del portfolio (`andyechc.github.io`: tinta/papel/muted/acento `#346c6e`, Instrument Serif + Inter + Space Grotesk, grilla editorial, sin glows). Los **mockups de cada app** siguen el lenguaje visual de esa app: Sonora (Apple Music, purple `#7C5CFF`, colores del álbum), Air Sound (HIG, azul `#0090E9`) y BatMonitor (dark `#080808`, verde `#2EE6A6`, M PLUS 1p para cifras).
 
 - **URL del source:** <https://andyechc.is-a.dev/apps/altstore.json>
 - **Web:** <https://andyechc.is-a.dev/apps/>
@@ -14,6 +16,7 @@ En AltStore/SideStore: Sources (+) → pegá la URL → Add.
 |---|---|---|---|---|
 | Sonora | `com.andyechc.sonora` | 1.0.4 (5) | entertainment | [Sonora-unsigned.ipa](https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa) |
 | Air Sound | `com.andyechc.airsound.ios` | 1.0 (1) | utilities | [AirSound-unsigned.ipa](https://github.com/andyechc/air-sound/releases/latest/download/AirSound-unsigned.ipa) |
+| BatMonitor | `com.andyechc.batmonitor` | 1.1 (2) | utilities | [BatMonitor-unsigned.ipa](https://github.com/andyechc/batmonitor/releases/latest/download/BatMonitor-unsigned.ipa) |
 
 Las IPAs van **sin firmar**: AltStore Classic las firma con tu Apple ID al instalar. El nombre del asset es fijo (`Sonora-unsigned.ipa`, `AirSound-unsigned.ipa`); al publicar un release nuevo con el mismo nombre, `releases/latest/download/...` y las actualizaciones del source siguen funcionando sin tocar URLs.
 
@@ -30,14 +33,19 @@ Assets:
 
 - `assets/logo.svg` — **copia exacta** de `static/logo.svg` del portfolio (æ + punto teal). Se usa siempre como `<img>` (nav, hero, footer, source row) para que renderice igual que en el portfolio; no re-tipografiar el logo a mano.
 - `assets/source-icon-v3.png` — icono del source (1024×1024): `logo.svg` exacto sobre tinta plana `#0a0a0a`, sin grilla ni glow. AltStore lo recorta en círculo.
-- `assets/source-header-v2.png` — header 3:2 (1500×1000) para el About del source (`headerURL`), editorial y monocromo con los dos iconos de apps.
-- `assets/og-v2.png` — preview social 1200×630; `assets/apple-touch-icon-v2.png` — touch icon 180×180.
-- `assets/sonora-icon.png` y `assets/air-sound-icon.png` — iconos de apps (1024×1024).
-- `assets/screenshots/` — capturas de presentación 1170×2535 (9:19.5 exacto) con datos reales, en el estilo editorial del portfolio:
-  - Sonora: `sonora-01-reproductor.png` … `sonora-06-almacenamiento.png`.
-  - Air Sound: `air-sound-01-discovery.png` … `air-sound-03-mac.png`.
+- `assets/source-header-v3.png` — header 3:2 (1500×1000) para el About del source (`headerURL`), editorial portfolio con los tres iconos de apps y el copy de Sonora, Air Sound y BatMonitor.
+- `assets/og-v3.png` — preview social 1200×630; `assets/apple-touch-icon-v2.png` — touch icon 180×180.
+- `assets/sonora-icon.png`, `assets/air-sound-icon.png` y `assets/batmonitor-icon.png` — iconos de apps (1024×1024).
+- `assets/screenshots/` — mockups de presentación 1170×2535 (9:19.5 exacto), cada uno con el estilo de su app:
+  - `assets/screenshots/sonora/`: `sonora-01-reproductor.png` … `sonora-06-almacenamiento.png` (capturas reales de la app en el simulador con una biblioteca de ejemplo de hits populares Billboard/Grammy: The Weeknd, Billie Eilish, Sabrina Carpenter, Kendrick Lamar, Lady Gaga & Bruno Mars, Taylor Swift, Bad Bunny y SZA).
+  - `assets/screenshots/air-sound/`: `air-sound-01-discovery.png` … `air-sound-03-mac.png` (capturas reales de la app).
+  - `assets/screenshots/batmonitor/`: `batmonitor-01-resumen.png` … `batmonitor-03-estado.png` (capturas de la app BatMonitor).
 - `assets/fonts/` — Instrument Serif, Inter y Space Grotesk (subset latin woff2, self-hosted).
-- `assets/site.css` + `index.html` — landing con los mismos tokens/componentes que el portfolio (nav pill flotante, hero tipográfico, spreads numerados, noticias en filas hairline, pasos y footer). GitHub Pages sirve desde la raíz gracias a `.nojekyll`.
+- `assets/site.css` + `index.html` — landing con los mismos tokens/componentes que el portfolio (nav pill flotante, hero tipográfico, spreads numerados para las tres apps, noticias en filas hairline, pasos y footer). GitHub Pages sirve desde la raíz gracias a `.nojekyll`.
+
+## BatMonitor iOS
+
+El IPA iOS se compila desde `../batmonitor/ios` (proyecto iOS 26+, versión 1.1 build 2) y se sube como asset `BatMonitor-unsigned.ipa` al release `v1.7` de `andyechc/batmonitor` (ese release también contiene el APK de Android; `releases/latest/download/BatMonitor-unsigned.ipa` resuelve al asset). El `Info.plist` usa `$(MARKETING_VERSION)` / `$(CURRENT_PROJECT_VERSION)` para que el IPA reporte 1.1 (2). La app iOS no incluye el soporte ANT que sí tiene Android; no anunciarlo en el resumen de iOS.
 
 Caché: AltStore y GitHub Pages cachean imágenes por URL. Al cambiar un icono, header, OG o screenshot, **usar un nombre de archivo nuevo** (v2, v3, carpeta nueva) y actualizar `altstore.json`/`index.html`. Nunca pisar el mismo nombre.
 

@@ -2,14 +2,15 @@
   "name": "andyechc",
   "identifier": "com.andyechc.apps.source",
   "subtitle": "Apps hechas a mano para mi iPhone.",
-  "description": "Source personal de AltStore con todas mis apps: Sonora, mi reproductor de música con descargas reales por Telegram, y Air Sound, que lleva el audio de mi Mac al iPhone por Wi-Fi local. Sin nube, sin cuentas, sin relleno.",
+  "description": "Source personal de AltStore con todas mis apps: Sonora, mi reproductor de música con descargas reales por Telegram; Air Sound, que lleva el audio de mi Mac al iPhone por Wi-Fi local; y BatMonitor, para leer tu batería BMS por Bluetooth. Sin nube, sin cuentas, sin relleno.",
   "iconURL": "https://andyechc.is-a.dev/apps/assets/source-icon-v3.png",
-  "headerURL": "https://andyechc.is-a.dev/apps/assets/source-header-v2.png",
+  "headerURL": "https://andyechc.is-a.dev/apps/assets/source-header-v3.png",
   "website": "https://andyechc.is-a.dev/apps/",
   "tintColor": "#346C6E",
   "featuredApps": [
     "com.andyechc.sonora",
-    "com.andyechc.airsound.ios"
+    "com.andyechc.airsound.ios",
+    "com.andyechc.batmonitor"
   ],
   "apps": [
     {
@@ -22,12 +23,12 @@
       "tintColor": "#7C5CFF",
       "category": "entertainment",
       "screenshots": [
-        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-01-reproductor.png",
-        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-02-letras.png",
-        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-03-biblioteca.png",
-        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-04-artistas.png",
-        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-05-descargas.png",
-        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-06-almacenamiento.png"
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-01-reproductor.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-02-letras.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-03-biblioteca.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-04-album.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-05-inicio.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-06-almacenamiento.png"
       ],
       "versions": [
         {
@@ -51,9 +52,9 @@
       "tintColor": "#0090E9",
       "category": "utilities",
       "screenshots": [
-        "https://andyechc.is-a.dev/apps/assets/screenshots/air-sound-01-discovery.png",
-        "https://andyechc.is-a.dev/apps/assets/screenshots/air-sound-02-reproductor.png",
-        "https://andyechc.is-a.dev/apps/assets/screenshots/air-sound-03-mac.png"
+        "https://andyechc.is-a.dev/apps/assets/screenshots/air-sound/air-sound-01-discovery.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/air-sound/air-sound-02-reproductor.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/air-sound/air-sound-03-mac.png"
       ],
       "versions": [
         {
@@ -66,16 +67,52 @@
           "minOSVersion": "17.0"
         }
       ]
+    },
+    {
+      "name": "BatMonitor",
+      "bundleIdentifier": "com.andyechc.batmonitor",
+      "developerName": "andyechc",
+      "subtitle": "Tu BMS, por Bluetooth.",
+      "localizedDescription": "BatMonitor lee tu batería XiaoXiang por Bluetooth LE directo desde el iPhone, sin cuentas ni nube.\n\nVes en vivo el porcentaje de carga, voltaje, corriente, potencia, ciclos, temperatura máxima y desbalance del pack. La pestaña de celdas muestra el voltaje de cada celda; la de estado, protecciones, firmware, capacidad nominal y balanceo; y la de control permite activar o desactivar carga y descarga, balanceo manual y limpiar protecciones, siempre con confirmación.\n\nPodés guardar varias baterías, renombrarlas y ver su última lectura real antes de reconectar. La interfaz sigue el tema oscuro o claro del sistema, en español e inglés.",
+      "iconURL": "https://andyechc.is-a.dev/apps/assets/batmonitor-icon.png",
+      "tintColor": "#0FA678",
+      "category": "utilities",
+      "screenshots": [
+        "https://andyechc.is-a.dev/apps/assets/screenshots/batmonitor/batmonitor-01-resumen.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/batmonitor/batmonitor-02-celdas.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/batmonitor/batmonitor-03-estado.png"
+      ],
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "2",
+          "date": "2026-12-18T17:40:22Z",
+          "localizedDescription": "Primera versión en AltStore. Lectura en vivo de baterías XiaoXiang por Bluetooth LE: resumen con batería animada, celdas, estado y control; tema oscuro o claro y varias baterías guardadas.",
+          "downloadURL": "https://github.com/andyechc/batmonitor/releases/latest/download/BatMonitor-unsigned.ipa",
+          "size": 1752946,
+          "minOSVersion": "26.0"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "BatMonitor llega a AltStore",
+      "identifier": "batmonitor-1-1",
+      "caption": "Leé tu batería BMS por Bluetooth en el iPhone: carga, voltaje, celdas, protecciones y control, sin cuentas ni nube.",
+      "date": "2026-12-18T17:40:22Z",
+      "tintColor": "#346C6E",
+      "imageURL": "https://andyechc.is-a.dev/apps/assets/screenshots/batmonitor/batmonitor-01-resumen.png",
+      "url": "https://andyechc.is-a.dev/apps/#batmonitor",
+      "appID": "com.andyechc.batmonitor"
+    },
     {
       "title": "Sonora 1.0.4: letras descargables",
       "identifier": "sonora-1-0-4",
       "caption": "¿La canción no trae letra embebida? Tocá «Descargar letra»: Sonora la busca en LRCLIB (o lyrics.ovh), la guarda en los metadatos de la canción y la muestra al instante, también sin conexión.",
       "date": "2026-12-17T22:11:39Z",
       "tintColor": "#346C6E",
-      "imageURL": "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-01-reproductor.png",
+      "imageURL": "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-01-reproductor.png",
       "url": "https://andyechc.is-a.dev/apps/#sonora",
       "appID": "com.andyechc.sonora"
     },
@@ -85,7 +122,7 @@
       "caption": "El audio del sistema de tu Mac viaja por Wi-Fi local hasta tu iPhone. Descubrimiento por Bonjour, salida por AirPods, Bluetooth o AirPlay y conexión manual por IP.",
       "date": "2026-12-17T16:21:00Z",
       "tintColor": "#346C6E",
-      "imageURL": "https://andyechc.is-a.dev/apps/assets/screenshots/air-sound-01-discovery.png",
+      "imageURL": "https://andyechc.is-a.dev/apps/assets/screenshots/air-sound/air-sound-01-discovery.png",
       "url": "https://andyechc.is-a.dev/apps/#air-sound",
       "appID": "com.andyechc.airsound.ios"
     }
