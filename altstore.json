@@ -18,7 +18,7 @@
       "bundleIdentifier": "com.andyechc.sonora",
       "developerName": "andyechc",
       "subtitle": "Tu música, descargada desde Telegram.",
-      "localizedDescription": "Sonora es un reproductor de música personal con estética Apple Music, hecho para iPhone.\n\nBuscá artistas, álbumes o canciones con el bot @DeezLoadApp en Telegram y descargá MP3 reales a tu biblioteca, con cola de descargas y progreso en vivo. Cada pista llega con carátula, álbum, año y letras embebidas.\n\nEl reproductor toma los colores de la carátula y suma cola, shuffle, repetición, AirPlay y controles remotos. Los artistas se completan con foto y biografía desde Deezer y Wikipedia, y podés editarlos a mano.\n\nSi una canción no trae letra embebida, podés descargarla desde la hoja de letra (busca en LRCLIB con respaldo en lyrics.ovh) y queda guardada en los metadatos de la canción.\n\nTodo queda en tu iPhone y es visible desde la app Archivos. La gestión de almacenamiento te deja borrar por álbum, artista o canción.",
+      "localizedDescription": "Sonora es un reproductor de música personal con estética Apple Music, hecho para iPhone.\n\nBuscá artistas, álbumes o canciones con el bot @DeezLoadApp en Telegram y descargá MP3 reales a tu biblioteca, con cola de descargas y progreso en vivo. Cada pista llega con carátula, álbum, año y letras embebidas.\n\nEl reproductor toma los colores de la carátula y suma cola, shuffle, repetición, AirPlay y controles remotos. Los artistas se completan con foto y biografía desde Deezer y Wikipedia, y podés editarlos a mano.\n\nSi una canción no trae letra embebida, podés descargarla desde la hoja de letra (busca en LRCLIB con respaldo en lyrics.ovh) y queda guardada en los metadatos de la canción.\n\nLas listas se editan a tu gusto: su portada es un collage con cada canción en su lugar, o podés elegir la carátula de una canción de la lista o importar una foto de la galería.\n\nTodo queda en tu iPhone y es visible desde la app Archivos. La gestión de almacenamiento te deja borrar por álbum, artista o canción.",
       "iconURL": "https://andyechc.is-a.dev/apps/assets/sonora-icon.png",
       "tintColor": "#7C5CFF",
       "category": "entertainment",
@@ -32,12 +32,12 @@
       ],
       "versions": [
         {
-          "version": "1.0.4",
-          "buildVersion": "5",
-          "date": "2026-12-17T22:11:39Z",
-          "localizedDescription": "Nuevo botón «Descargar letra» en canciones sin letra embebida: la busca en LRCLIB (con respaldo en lyrics.ovh), la convierte a texto plano si viene sincronizada y la guarda en los metadatos de la canción para verla sin conexión. Incluye el reproductor nativo, descargas reales por Telegram, biblioteca local, gestión de almacenamiento y artistas editables.",
+          "version": "1.0.5",
+          "buildVersion": "6",
+          "date": "2026-12-21T22:24:13Z",
+          "localizedDescription": "Portadas de lista editables: collage automático con cada canción en su lugar, elegir la carátula de una canción de la lista o importar una foto de la galería. Los botones de Play principales ahora son redondos, solo con icono, glass en el accent morado. Incluye letras descargables, reproductor nativo, descargas reales por Telegram, biblioteca local, gestión de almacenamiento y artistas editables.",
           "downloadURL": "https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa",
-          "size": 29441800,
+          "size": 29518967,
           "minOSVersion": "18.0"
         }
       ]
@@ -96,6 +96,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Sonora 1.0.5: listas con portada propia y Play redondo",
+      "identifier": "sonora-1-0-5",
+      "caption": "El collage de cada lista pone una carátula por canción; también podés elegir una de ellas o importar una foto de la galería como portada. Los botones de Play de álbum, artista, lista y mezcla ahora son redondos, con icono y glass en el accent morado.",
+      "date": "2026-12-21T22:24:13Z",
+      "tintColor": "#346C6E",
+      "imageURL": "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-03-biblioteca.png",
+      "url": "https://andyechc.is-a.dev/apps/#sonora",
+      "appID": "com.andyechc.sonora"
+    },
     {
       "title": "BatMonitor llega a AltStore",
       "identifier": "batmonitor-1-1",

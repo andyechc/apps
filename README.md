@@ -2,6 +2,8 @@
 
 Source personal de AltStore con las apps de andyechc: **Sonora**, **Air Sound** y **BatMonitor**.
 
+En Sonora, las listas tienen portada editable: collage automatico con una carátula por canción, elegir una carátula de la lista o importar una foto de la galería; los botones Play principales son redondos, con icono y glass en el accent.
+
 La **web y el resumen de apps** siguen los guidelines del portfolio (`andyechc.github.io`: tinta/papel/muted/acento `#346c6e`, Instrument Serif + Inter + Space Grotesk, grilla editorial, sin glows). Los **mockups de cada app** siguen el lenguaje visual de esa app: Sonora (Apple Music, purple `#7C5CFF`, colores del álbum), Air Sound (HIG, azul `#0090E9`) y BatMonitor (dark `#080808`, verde `#2EE6A6`, M PLUS 1p para cifras).
 
 - **URL del source:** <https://andyechc.is-a.dev/apps/altstore.json>
@@ -14,7 +16,7 @@ En AltStore/SideStore: Sources (+) → pegá la URL → Add.
 
 | App | Bundle ID | Versión | Categoría | IPA |
 |---|---|---|---|---|
-| Sonora | `com.andyechc.sonora` | 1.0.4 (5) | entertainment | [Sonora-unsigned.ipa](https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa) |
+| Sonora | `com.andyechc.sonora` | 1.0.5 (6) | entertainment | [Sonora-unsigned.ipa](https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa) |
 | Air Sound | `com.andyechc.airsound.ios` | 1.0 (1) | utilities | [AirSound-unsigned.ipa](https://github.com/andyechc/air-sound/releases/latest/download/AirSound-unsigned.ipa) |
 | BatMonitor | `com.andyechc.batmonitor` | 1.1 (2) | utilities | [BatMonitor-unsigned.ipa](https://github.com/andyechc/batmonitor/releases/latest/download/BatMonitor-unsigned.ipa) |
 
@@ -70,8 +72,8 @@ ditto .build-unsigned/Build/Products/Release-iphoneos/Sonora.app dist/Payload/So
 2. Publicar el release en este repo con el asset de nombre fijo:
 
 ```bash
-gh release create v1.0.4 ../sonora/dist/Sonora-unsigned.ipa -R andyechc/apps \
-  -t "Sonora 1.0.4" -n "Notas de la versión…"
+gh release create v1.0.5 ../sonora/dist/Sonora-unsigned.ipa -R andyechc/apps \
+  -t "Sonora 1.0.5" -n "Notas de la versión…"
 ```
 
 3. Actualizar en `altstore.json`: `version` (igual a `CFBundleShortVersionString`), `buildVersion` (`CFBundleVersion`), `date`, `size` (bytes exactos de la IPA), `localizedDescription` y, si cambian, `screenshots`. Commit y push a `main`.
