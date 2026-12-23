@@ -18,26 +18,26 @@
       "bundleIdentifier": "com.andyechc.sonora",
       "developerName": "andyechc",
       "subtitle": "Tu música, descargada desde Telegram.",
-      "localizedDescription": "Sonora es un reproductor de música personal con estética Apple Music, hecho para iPhone.\n\nBuscá artistas, álbumes o canciones con el bot @DeezLoadApp en Telegram y descargá MP3 reales a tu biblioteca, con cola de descargas y progreso en vivo. Cada pista llega con carátula, álbum, año y letras embebidas.\n\nEl reproductor toma los colores de la carátula y suma cola, shuffle, repetición, AirPlay y controles remotos. Los artistas se separan automáticamente cuando una canción tiene varios (coma, &, feat., etc.): cada uno tiene su propia página, foto y biografía desde Deezer y Wikipedia, y podés editarlos a mano. Los álbumes con el mismo título y artistas en común se unifican aunque algunas canciones tengan invitados distintos.\n\nSi una canción no trae letra embebida, podés descargarla desde la hoja de letra (busca en LRCLIB con respaldo en lyrics.ovh) y queda guardada en los metadatos de la canción.\n\nLas listas se editan a tu gusto: su portada es un collage con cada canción en su lugar, o podés elegir la carátula de una canción de la lista o importar una foto de la galería.\n\nTodo queda en tu iPhone y es visible desde la app Archivos. La gestión de almacenamiento te deja borrar por álbum, artista o canción, o eliminar todo desde el menú de tres puntos.",
+      "localizedDescription": "Sonora es un reproductor de música personal con estética Apple Music, hecho para iPhone.\n\nBuscá artistas, álbumes o canciones con el bot @DeezLoadApp en Telegram y descargá MP3 reales a tu biblioteca, con cola de descargas y progreso en vivo. Cada pista llega con carátula, álbum, año y letras embebidas.\n\nEl reproductor toma los colores de la carátula y suma cola, shuffle, repetición, AirPlay y controles remotos. Los artistas se separan automáticamente cuando una canción tiene varios (coma, &, feat., etc.): cada uno tiene su propia página, foto y biografía desde Deezer y Wikipedia, y podés editarlos a mano. Los álbumes con el mismo título y artistas en común se unifican aunque algunas canciones tengan invitados distintos. El botón de compartir del reproductor crea una foto promocional para historias —portada, canción, artista, álbum, logo y el minuto exacto, en vertical u horizontal, con fondo difuminado y opciones de lettering y minuto actual—.\n\nSi una canción no trae letra embebida, podés descargarla desde la hoja de letra (busca en LRCLIB con respaldo en lyrics.ovh) y queda guardada en los metadatos de la canción.\n\nLas listas se editan a tu gusto: su portada es un collage con cada canción en su lugar, o podés elegir la carátula de una canción de la lista o importar una foto de la galería.\n\nTodo queda en tu iPhone y es visible desde la app Archivos. La gestión de almacenamiento te deja borrar por álbum, artista o canción, o eliminar todo desde el menú de tres puntos.",
       "iconURL": "https://andyechc.is-a.dev/apps/assets/sonora-icon.png",
       "tintColor": "#7C5CFF",
       "category": "entertainment",
       "screenshots": [
-        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-01-reproductor.png",
-        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-02-letras.png",
-        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-03-biblioteca.png",
-        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-04-album.png",
-        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-05-inicio.png",
-        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-06-almacenamiento.png"
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-v2/sonora-01-reproductor.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-v2/sonora-02-historia.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-v2/sonora-03-artistas.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-v2/sonora-04-almacenamiento.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-v2/sonora-05-listas.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-v2/sonora-06-letras.png"
       ],
       "versions": [
         {
-          "version": "1.0.6",
-          "buildVersion": "7",
-          "date": "2026-12-23T19:42:21Z",
-          "localizedDescription": "Artistas separados y álbumes unificados: los créditos con varios artistas (coma, &, feat., etc.) crean fichas independientes con su propia foto y biografía, y los álbumes con el mismo título y artistas en común se fusionan en uno solo aunque algunas canciones tengan invitados distintos. La gestión de almacenamiento suma un menú de tres puntos con Seleccionar y Eliminar todo con confirmación. Incluye portadas de lista editables, letras descargables, reproductor nativo, descargas reales por Telegram y artistas editables.",
+          "version": "1.0.7",
+          "buildVersion": "8",
+          "date": "2026-12-23T20:34:44Z",
+          "localizedDescription": "Compartir historia: un botón arriba a la derecha del reproductor genera una foto promocional en PNG (vertical 9:16 u horizontal 16:9) con portada, canción, artista, álbum, logo de la app, lettering «Escuchando ahora…» y el minuto exacto con barra de progreso, sobre un fondo con la portada ampliada y difuminada. Incluye artistas separados, álbumes unificados, gestión de almacenamiento con Eliminar todo, portadas de lista editables, letras descargables y descargas reales por Telegram.",
           "downloadURL": "https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa",
-          "size": 29572203,
+          "size": 29783729,
           "minOSVersion": "18.0"
         }
       ]
@@ -96,6 +96,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Sonora 1.0.7: compartí lo que escuchás en historias",
+      "identifier": "sonora-1-0-7",
+      "caption": "El botón de compartir del reproductor arma una foto promocional con portada, canción, artista, álbum, logo y el minuto exacto, con fondo difuminado y opciones de lettering y formato vertical u horizontal. Se suma a los artistas separados, los álbumes unificados y el menú ⋯ con Eliminar todo.",
+      "date": "2026-12-23T20:34:44Z",
+      "tintColor": "#346C6E",
+      "imageURL": "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-v2/sonora-02-historia.png",
+      "url": "https://andyechc.is-a.dev/apps/#sonora",
+      "appID": "com.andyechc.sonora"
+    },
     {
       "title": "Sonora 1.0.6: artistas separados, álbumes unidos y Eliminar todo",
       "identifier": "sonora-1-0-6",

@@ -2,7 +2,7 @@
 
 Source personal de AltStore con las apps de andyechc: **Sonora**, **Air Sound** y **BatMonitor**.
 
-En Sonora, los artistas con créditos múltiples (coma, `&`, feat., etc.) se muestran como fichas independientes con su propia foto y biografía, y los álbumes con el mismo título y artistas en común se unifican en uno solo. La gestión de almacenamiento suma un menú de tres puntos con **Seleccionar** y **Eliminar todo** (con confirmación). Las listas mantienen sus portadas editables: collage automatico con una carátula por canción, elegir una carátula de la lista o importar una foto de la galería; los botones Play principales son redondos, con icono y glass en el accent.
+En Sonora, el botón de compartir del reproductor arma una foto promocional para historias (vertical u horizontal) con portada, canción, artista, álbum, logo, lettering opcional «Escuchando ahora…» y el minuto exacto, sobre un fondo con la portada ampliada y difuminada. Los artistas con créditos múltiples (coma, `&`, feat., etc.) se muestran como fichas independientes con su propia foto y biografía, y los álbumes con el mismo título y artistas en común se unifican en uno solo. La gestión de almacenamiento suma un menú de tres puntos con **Seleccionar** y **Eliminar todo** (con confirmación). Las listas mantienen sus portadas editables: collage automatico con una carátula por canción, elegir una carátula de la lista o importar una foto de la galería; los botones Play principales son redondos, con icono y glass en el accent.
 
 La **web y el resumen de apps** siguen los guidelines del portfolio (`andyechc.github.io`: tinta/papel/muted/acento `#346c6e`, Instrument Serif + Inter + Space Grotesk, grilla editorial, sin glows). Los **mockups de cada app** siguen el lenguaje visual de esa app: Sonora (Apple Music, purple `#7C5CFF`, colores del álbum), Air Sound (HIG, azul `#0090E9`) y BatMonitor (dark `#080808`, verde `#2EE6A6`, M PLUS 1p para cifras).
 
@@ -16,7 +16,7 @@ En AltStore/SideStore: Sources (+) → pegá la URL → Add.
 
 | App | Bundle ID | Versión | Categoría | IPA |
 |---|---|---|---|---|
-| Sonora | `com.andyechc.sonora` | 1.0.6 (7) | entertainment | [Sonora-unsigned.ipa](https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa) |
+| Sonora | `com.andyechc.sonora` | 1.0.7 (8) | entertainment | [Sonora-unsigned.ipa](https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa) |
 | Air Sound | `com.andyechc.airsound.ios` | 1.0 (1) | utilities | [AirSound-unsigned.ipa](https://github.com/andyechc/air-sound/releases/latest/download/AirSound-unsigned.ipa) |
 | BatMonitor | `com.andyechc.batmonitor` | 1.1 (2) | utilities | [BatMonitor-unsigned.ipa](https://github.com/andyechc/batmonitor/releases/latest/download/BatMonitor-unsigned.ipa) |
 
@@ -39,7 +39,7 @@ Assets:
 - `assets/og-v3.png` — preview social 1200×630; `assets/apple-touch-icon-v2.png` — touch icon 180×180.
 - `assets/sonora-icon.png`, `assets/air-sound-icon.png` y `assets/batmonitor-icon.png` — iconos de apps (1024×1024).
 - `assets/screenshots/` — mockups de presentación 1170×2535 (9:19.5 exacto), cada uno con el estilo de su app:
-  - `assets/screenshots/sonora/`: `sonora-01-reproductor.png` … `sonora-06-almacenamiento.png` (capturas reales de la app en el simulador con una biblioteca de ejemplo de hits populares Billboard/Grammy: The Weeknd, Billie Eilish, Sabrina Carpenter, Kendrick Lamar, Lady Gaga & Bruno Mars, Taylor Swift, Bad Bunny y SZA).
+  - `assets/screenshots/sonora-v2/`: `sonora-01-reproductor.png`, `sonora-02-historia.png`, `sonora-03-artistas.png`, `sonora-04-almacenamiento.png`, `sonora-05-listas.png` y `sonora-06-letras.png`. Seis paneles 1170×2535 con composición editorial inspirada en mockups de App Store (titular grande centrado, subtítulo en pill blanca, descripción breve, iPhone con captura real y tarjetas flotantes superpuestas) en el lenguaje oscuro/purple de Sonora, con capturas reales del simulador y contenido de hits populares (The Weeknd, Billie Eilish, Sabrina Carpenter, Kendrick Lamar, Bad Bunny, Taylor Swift, Lady Gaga & Bruno Mars y SZA). Los archivos anteriores en `screenshots/sonora/` se retiraron al renovar la URL (cache busting de AltStore).
   - `assets/screenshots/air-sound/`: `air-sound-01-discovery.png` … `air-sound-03-mac.png` (capturas reales de la app).
   - `assets/screenshots/batmonitor/`: `batmonitor-01-resumen.png` … `batmonitor-03-estado.png` (capturas de la app BatMonitor).
 - `assets/fonts/` — Instrument Serif, Inter y Space Grotesk (subset latin woff2, self-hosted).
