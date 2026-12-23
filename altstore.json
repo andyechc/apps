@@ -18,7 +18,7 @@
       "bundleIdentifier": "com.andyechc.sonora",
       "developerName": "andyechc",
       "subtitle": "Tu música, descargada desde Telegram.",
-      "localizedDescription": "Sonora es un reproductor de música personal con estética Apple Music, hecho para iPhone.\n\nBuscá artistas, álbumes o canciones con el bot @DeezLoadApp en Telegram y descargá MP3 reales a tu biblioteca, con cola de descargas y progreso en vivo. Cada pista llega con carátula, álbum, año y letras embebidas.\n\nEl reproductor toma los colores de la carátula y suma cola, shuffle, repetición, AirPlay y controles remotos. Los artistas se completan con foto y biografía desde Deezer y Wikipedia, y podés editarlos a mano.\n\nSi una canción no trae letra embebida, podés descargarla desde la hoja de letra (busca en LRCLIB con respaldo en lyrics.ovh) y queda guardada en los metadatos de la canción.\n\nLas listas se editan a tu gusto: su portada es un collage con cada canción en su lugar, o podés elegir la carátula de una canción de la lista o importar una foto de la galería.\n\nTodo queda en tu iPhone y es visible desde la app Archivos. La gestión de almacenamiento te deja borrar por álbum, artista o canción.",
+      "localizedDescription": "Sonora es un reproductor de música personal con estética Apple Music, hecho para iPhone.\n\nBuscá artistas, álbumes o canciones con el bot @DeezLoadApp en Telegram y descargá MP3 reales a tu biblioteca, con cola de descargas y progreso en vivo. Cada pista llega con carátula, álbum, año y letras embebidas.\n\nEl reproductor toma los colores de la carátula y suma cola, shuffle, repetición, AirPlay y controles remotos. Los artistas se separan automáticamente cuando una canción tiene varios (coma, &, feat., etc.): cada uno tiene su propia página, foto y biografía desde Deezer y Wikipedia, y podés editarlos a mano. Los álbumes con el mismo título y artistas en común se unifican aunque algunas canciones tengan invitados distintos.\n\nSi una canción no trae letra embebida, podés descargarla desde la hoja de letra (busca en LRCLIB con respaldo en lyrics.ovh) y queda guardada en los metadatos de la canción.\n\nLas listas se editan a tu gusto: su portada es un collage con cada canción en su lugar, o podés elegir la carátula de una canción de la lista o importar una foto de la galería.\n\nTodo queda en tu iPhone y es visible desde la app Archivos. La gestión de almacenamiento te deja borrar por álbum, artista o canción, o eliminar todo desde el menú de tres puntos.",
       "iconURL": "https://andyechc.is-a.dev/apps/assets/sonora-icon.png",
       "tintColor": "#7C5CFF",
       "category": "entertainment",
@@ -32,12 +32,12 @@
       ],
       "versions": [
         {
-          "version": "1.0.5",
-          "buildVersion": "6",
-          "date": "2026-12-21T22:24:13Z",
-          "localizedDescription": "Portadas de lista editables: collage automático con cada canción en su lugar, elegir la carátula de una canción de la lista o importar una foto de la galería. Los botones de Play principales ahora son redondos, solo con icono, glass en el accent morado. Incluye letras descargables, reproductor nativo, descargas reales por Telegram, biblioteca local, gestión de almacenamiento y artistas editables.",
+          "version": "1.0.6",
+          "buildVersion": "7",
+          "date": "2026-12-23T19:42:21Z",
+          "localizedDescription": "Artistas separados y álbumes unificados: los créditos con varios artistas (coma, &, feat., etc.) crean fichas independientes con su propia foto y biografía, y los álbumes con el mismo título y artistas en común se fusionan en uno solo aunque algunas canciones tengan invitados distintos. La gestión de almacenamiento suma un menú de tres puntos con Seleccionar y Eliminar todo con confirmación. Incluye portadas de lista editables, letras descargables, reproductor nativo, descargas reales por Telegram y artistas editables.",
           "downloadURL": "https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa",
-          "size": 29518967,
+          "size": 29572203,
           "minOSVersion": "18.0"
         }
       ]
@@ -96,6 +96,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Sonora 1.0.6: artistas separados, álbumes unidos y Eliminar todo",
+      "identifier": "sonora-1-0-6",
+      "caption": "Los créditos con varios artistas (coma, &, feat., etc.) ahora son fichas independientes con su propia foto y biografía, y los álbumes con el mismo título y artistas en común se fusionan en uno solo. La gestión de almacenamiento suma un menú de tres puntos con Seleccionar y Eliminar todo.",
+      "date": "2026-12-23T19:42:21Z",
+      "tintColor": "#346C6E",
+      "imageURL": "https://andyechc.is-a.dev/apps/assets/screenshots/sonora/sonora-05-inicio.png",
+      "url": "https://andyechc.is-a.dev/apps/#sonora",
+      "appID": "com.andyechc.sonora"
+    },
     {
       "title": "Sonora 1.0.5: listas con portada propia y Play redondo",
       "identifier": "sonora-1-0-5",
