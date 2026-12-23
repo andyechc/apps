@@ -2,7 +2,7 @@
 
 Source personal de AltStore con las apps de andyechc: **Sonora**, **Air Sound** y **BatMonitor**.
 
-En Sonora, el botón de compartir del reproductor arma una foto promocional o un video MP4 de 30 s (≈600 KB, máximo 700 KB) para historias (vertical u horizontal) con portada, canción, artista, álbum, logo, lettering opcional «Escuchando ahora…» y el minuto exacto, sobre un fondo con la portada ampliada y difuminada. La modal usa botones glass solo con icono: X transparente para cerrar y compartir en accent. Los artistas con créditos múltiples (coma, `&`, feat., etc.) se muestran como fichas independientes con su propia foto y biografía, y los álbumes con el mismo título y artistas en común se unifican en uno solo. La gestión de almacenamiento suma un menú de tres puntos con **Seleccionar** y **Eliminar todo** (con confirmación). Las listas mantienen sus portadas editables: collage automatico con una carátula por canción, elegir una carátula de la lista o importar una foto de la galería; los botones Play principales son redondos, con icono y glass en el accent.
+En Sonora, el botón de compartir del reproductor arma una foto promocional o un video MP4 de 30 s para historias (vertical u horizontal) con portada, canción, artista, álbum, logo, lettering opcional «Escuchando ahora…» y el minuto exacto, sobre un fondo con la portada ampliada y difuminada. En Compartir historia se elige calidad **SD** (menos de 700 KB) u **HD** (hasta ~1.5 MB) y el video anima la barra de progreso; la modal usa botones glass solo con icono. Las letras se sincronizan con la canción (línea actual resaltada, resto opacado y scroll automático) y el botón de letra del reproductor activa el modo karaoke sobre la barra de progreso. Los artistas con créditos múltiples (coma, `&`, feat., etc.) se muestran como fichas independientes con su propia foto y biografía, y los álbumes con el mismo título y artistas en común se unifican en uno solo. La gestión de almacenamiento suma un menú de tres puntos con **Seleccionar** y **Eliminar todo** (con confirmación). Las listas mantienen sus portadas editables: collage automatico con una carátula por canción, elegir una carátula de la lista o importar una foto de la galería; los botones Play principales son redondos, con icono y glass en el accent.
 
 La **web y el resumen de apps** siguen los guidelines del portfolio (`andyechc.github.io`: tinta/papel/muted/acento `#346c6e`, Instrument Serif + Inter + Space Grotesk, grilla editorial, sin glows). Los **mockups de cada app** siguen el lenguaje visual de esa app: Sonora (Apple Music, purple `#7C5CFF`, colores del álbum), Air Sound (HIG, azul `#0090E9`) y BatMonitor (dark `#080808`, verde `#2EE6A6`, M PLUS 1p para cifras).
 
@@ -16,7 +16,7 @@ En AltStore/SideStore: Sources (+) → pegá la URL → Add.
 
 | App | Bundle ID | Versión | Categoría | IPA |
 |---|---|---|---|---|
-| Sonora | `com.andyechc.sonora` | 1.0.8 (9) | entertainment | [Sonora-unsigned.ipa](https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa) |
+| Sonora | `com.andyechc.sonora` | 1.0.9 (10) | entertainment | [Sonora-unsigned.ipa](https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa) |
 | Air Sound | `com.andyechc.airsound.ios` | 1.0 (1) | utilities | [AirSound-unsigned.ipa](https://github.com/andyechc/air-sound/releases/latest/download/AirSound-unsigned.ipa) |
 | BatMonitor | `com.andyechc.batmonitor` | 1.1 (2) | utilities | [BatMonitor-unsigned.ipa](https://github.com/andyechc/batmonitor/releases/latest/download/BatMonitor-unsigned.ipa) |
 

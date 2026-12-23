@@ -18,7 +18,7 @@
       "bundleIdentifier": "com.andyechc.sonora",
       "developerName": "andyechc",
       "subtitle": "Tu música, descargada desde Telegram.",
-      "localizedDescription": "Sonora es un reproductor de música personal con estética Apple Music, hecho para iPhone.\n\nBuscá artistas, álbumes o canciones con el bot @DeezLoadApp en Telegram y descargá MP3 reales a tu biblioteca, con cola de descargas y progreso en vivo. Cada pista llega con carátula, álbum, año y letras embebidas.\n\nEl reproductor toma los colores de la carátula y suma cola, shuffle, repetición, AirPlay y controles remotos. Los artistas se separan automáticamente cuando una canción tiene varios (coma, &, feat., etc.): cada uno tiene su propia página, foto y biografía desde Deezer y Wikipedia, y podés editarlos a mano. Los álbumes con el mismo título y artistas en común se unifican aunque algunas canciones tengan invitados distintos. El botón de compartir del reproductor crea una foto promocional o un video de 30 s para historias —portada, canción, artista, álbum, logo y el minuto exacto, en vertical u horizontal, con fondo difuminado y opciones de lettering y minuto actual—. El video pesa alrededor de 600 KB (máximo 700 KB) e incluye el audio de la canción.\n\nSi una canción no trae letra embebida, podés descargarla desde la hoja de letra (busca en LRCLIB con respaldo en lyrics.ovh) y queda guardada en los metadatos de la canción.\n\nLas listas se editan a tu gusto: su portada es un collage con cada canción en su lugar, o podés elegir la carátula de una canción de la lista o importar una foto de la galería.\n\nTodo queda en tu iPhone y es visible desde la app Archivos. La gestión de almacenamiento te deja borrar por álbum, artista o canción, o eliminar todo desde el menú de tres puntos.",
+      "localizedDescription": "Sonora es un reproductor de música personal con estética Apple Music, hecho para iPhone.\n\nBuscá artistas, álbumes o canciones con el bot @DeezLoadApp en Telegram y descargá MP3 reales a tu biblioteca, con cola de descargas y progreso en vivo. Cada pista llega con carátula, álbum, año y letras embebidas.\n\nEl reproductor toma los colores de la carátula y suma cola, shuffle, repetición, AirPlay y controles remotos. Los artistas se separan automáticamente cuando una canción tiene varios (coma, &, feat., etc.): cada uno tiene su propia página, foto y biografía desde Deezer y Wikipedia, y podés editarlos a mano. Los álbumes con el mismo título y artistas en común se unifican aunque algunas canciones tengan invitados distintos. El botón de compartir del reproductor crea una foto promocional o un video de 30 s para historias —portada, canción, artista, álbum, logo y el minuto exacto, en vertical u horizontal, con fondo difuminado y opciones de lettering y minuto actual—. Podés elegir calidad SD (menos de 700 KB) u HD (hasta ~1.5 MB); el video de 30 s incluye el audio y anima la barra de progreso con el minuto exacto.\n\nLas letras se sincronizan con la canción: la línea actual se resalta, las demás se opacan y la vista hace scroll automático. El botón de letra del reproductor activa un modo karaoke que reemplaza la barra de progreso por la línea actual con avance tipo cantado y las líneas anterior y siguiente. Si una canción no trae letra sincronizada, se descarga desde LRCLIB (con respaldo en lyrics.ovh) y queda guardada en la canción.\n\nLas listas se editan a tu gusto: su portada es un collage con cada canción en su lugar, o podés elegir la carátula de una canción de la lista o importar una foto de la galería.\n\nTodo queda en tu iPhone y es visible desde la app Archivos. La gestión de almacenamiento te deja borrar por álbum, artista o canción, o eliminar todo desde el menú de tres puntos.",
       "iconURL": "https://andyechc.is-a.dev/apps/assets/sonora-icon.png",
       "tintColor": "#7C5CFF",
       "category": "entertainment",
@@ -32,12 +32,12 @@
       ],
       "versions": [
         {
-          "version": "1.0.8",
-          "buildVersion": "9",
-          "date": "2026-12-23T21:00:19Z",
-          "localizedDescription": "Compartir historia suma video: además de la foto promocional en PNG (vertical u horizontal), ahora podés generar un video MP4 de 30 s con el audio de la canción, la tarjeta de portada, artista, álbum, logo, lettering «Escuchando ahora…» y el minuto exacto, con un peso aproximado de 600 KB (máximo 700 KB). La cabecera de la modal usa botones glass solo con icono: X transparente para cerrar y compartir en accent. Incluye artistas separados, álbumes unificados, gestión de almacenamiento con Eliminar todo, portadas de lista editables, letras descargables y descargas reales por Telegram.",
+          "version": "1.0.9",
+          "buildVersion": "10",
+          "date": "2026-12-23T22:02:01Z",
+          "localizedDescription": "Letras sincronizadas y modo karaoke: la línea actual se resalta, las demás se opacan y la letra hace scroll automático; el botón de letra del reproductor reemplaza la barra de progreso por la letra tipo karaoke (línea anterior, actual con avance cantado y siguiente). Compartir historia suma calidad SD (menos de 700 KB) u HD (hasta ~1.5 MB), animación de la barra de progreso y el minuto exacto en el video de 30 s, y compartido nativo corregido para estados de WhatsApp. Incluye artistas separados, álbumes unificados, gestión de almacenamiento con Eliminar todo, portadas de lista editables, letras descargables y descargas reales por Telegram.",
           "downloadURL": "https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa",
-          "size": 29825711,
+          "size": 29927576,
           "minOSVersion": "18.0"
         }
       ]
@@ -96,6 +96,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Sonora 1.0.9: letras sincronizadas, karaoke y video en SD/HD",
+      "identifier": "sonora-1-0-9",
+      "caption": "La letra sigue la canción con la línea actual resaltada, las demás opacadas y scroll automático; el botón de letra del reproductor activa el modo karaoke sobre la barra de progreso. Compartir historia suma calidad SD (<700 KB) u HD (~1.5 MB), barra animada en el video y compartido nativo corregido.",
+      "date": "2026-12-23T22:02:01Z",
+      "tintColor": "#346C6E",
+      "imageURL": "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-v3/sonora-02-historia.png",
+      "url": "https://andyechc.is-a.dev/apps/#sonora",
+      "appID": "com.andyechc.sonora"
+    },
     {
       "title": "Sonora 1.0.8: historias en video de 30 s",
       "identifier": "sonora-1-0-8",
