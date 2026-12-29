@@ -18,8 +18,8 @@
       "bundleIdentifier": "com.andyechc.sonora",
       "developerName": "andyechc",
       "subtitle": "Tu música, descargada desde Telegram.",
-      "localizedDescription": "Sonora es un reproductor de música personal con estética Apple Music, hecho para iPhone.\n\nBuscá artistas, álbumes o canciones con el bot @DeezLoadApp en Telegram y descargá MP3 reales a tu biblioteca, con cola de descargas y progreso en vivo. Cada pista llega con carátula, álbum, año y letras embebidas.\n\nEl reproductor toma los colores de la carátula y suma cola, shuffle, repetición, AirPlay y controles remotos. Los artistas se separan automáticamente cuando una canción tiene varios (coma, &, feat., etc.): cada uno tiene su propia página, foto y biografía desde Deezer y Wikipedia, y podés editarlos a mano. Los álbumes con el mismo título y artistas en común se unifican aunque algunas canciones tengan invitados distintos. El botón de compartir del reproductor crea una foto promocional o un video de 30 s para historias —portada, canción, artista, álbum, logo y el minuto exacto, en vertical u horizontal, con fondo difuminado y opciones de lettering y minuto actual—. Podés elegir calidad SD (menos de 700 KB) u HD (hasta ~1.5 MB); el video de 30 s incluye el audio y anima la barra de progreso con el minuto exacto.\n\nLas letras se sincronizan con la canción: la línea actual se resalta palabra por palabra —y sílaba por sílaba dentro de cada palabra—, las demás se opacan y la vista hace scroll automático. El botón de letra del reproductor activa un modo karaoke que reemplaza la barra de progreso por la línea actual con avance cantado y las líneas anterior y siguiente. Cada descarga desde Telegram busca y guarda automáticamente la letra plana y la letra sincronizada (LRCLIB con respaldo en lyrics.ovh) sin bloquear la descarga, y la letra sincronizada queda además como archivo .lrc junto al audio, visible en Archivos.\n\nLas listas se editan a tu gusto: su portada es un collage con cada canción en su lugar, o podés elegir la carátula de una canción de la lista o importar una foto de la galería.\n\nTodo queda en tu iPhone y es visible desde la app Archivos.\n\nLos ajustes están organizados por secciones —Telegram, Reproductor, Almacenamiento, Descargas y Acerca de—: al conectar Telegram se toman tu nombre, usuario y foto de perfil (que reemplaza el icono de engranaje), el reproductor permite configurar qué pasa al terminar una canción o la cola con mezclas automáticas y recordar aleatorio y repetición, las descargas se pueden limitar a Wi-Fi o a una velocidad máxima, y Acerca de comprueba si hay una versión nueva. La gestión de almacenamiento te deja borrar por álbum, artista o canción, o eliminar todo desde el menú de tres puntos.",
-      "iconURL": "https://andyechc.is-a.dev/apps/assets/sonora-icon.png",
+      "localizedDescription": "Sonora es un reproductor de música personal con estética Apple Music, hecho para iPhone.\n\nBuscá artistas, álbumes o canciones con el bot @DeezLoadApp en Telegram y descargá MP3 reales a tu biblioteca, con cola de descargas y progreso en vivo. Cada pista llega con carátula, álbum, año y letras embebidas.\n\nEl reproductor toma los colores de la carátula y suma cola, shuffle, repetición, AirPlay y controles remotos. Los artistas se separan automáticamente cuando una canción tiene varios (coma, &, feat., etc.): cada uno tiene su propia página, foto y biografía desde Deezer y Wikipedia, y podés editarlos a mano. Los álbumes con el mismo título y artistas en común se unifican aunque algunas canciones tengan invitados distintos. El botón de compartir del reproductor crea una foto promocional o un video de 30 s para historias —portada, canción, artista, álbum, logo y el minuto exacto, en vertical u horizontal, con fondo difuminado y opciones de lettering y minuto actual—. Podés elegir calidad SD (menos de 700 KB) u HD (hasta ~1.5 MB); el video de 30 s incluye el audio y anima la barra de progreso con el minuto exacto.\n\nLas letras se sincronizan con la canción: la línea actual se resalta palabra por palabra —y sílaba por sílaba dentro de cada palabra—, las demás se opacan y la vista hace scroll automático. El botón de letra del reproductor activa un modo karaoke que reemplaza la barra de progreso por la línea actual con avance cantado y las líneas anterior y siguiente. Cada descarga desde Telegram busca y guarda automáticamente la letra plana y la letra sincronizada (LRCLIB con respaldo en lyrics.ovh) sin bloquear la descarga, y la letra sincronizada queda además como archivo .lrc junto al audio, visible en Archivos.\n\nLas listas se editan a tu gusto: su portada es un collage con cada canción en su lugar, o podés elegir la carátula de una canción de la lista o importar una foto de la galería.\n\nTodo queda en tu iPhone y es visible desde la app Archivos.\n\nLa interfaz está en español e inglés, con un icono renovado de S geométrica y nota musical. Los ajustes están organizados por secciones —Telegram, Reproductor, Almacenamiento, Descargas y Acerca de—: al conectar Telegram se toman tu nombre, usuario y foto de perfil (que reemplaza el icono de engranaje), el reproductor permite elegir la transición entre canciones (En plano o Fundido) y recordar aleatorio y repetición, las descargas se pueden limitar a Wi-Fi o a una velocidad máxima, y Acerca de comprueba si hay una versión nueva. La gestión de almacenamiento te deja borrar por álbum, artista o canción deslizando o con selección múltiple, o eliminar todo desde el menú de tres puntos. La biblioteca carga canciones de forma incremental y los artistas tienen índice alfabético.",
+      "iconURL": "https://andyechc.is-a.dev/apps/assets/sonora-icon-v2.png",
       "tintColor": "#7C5CFF",
       "category": "entertainment",
       "screenshots": [
@@ -31,6 +31,15 @@
         "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-v3/sonora-06-letras.png"
       ],
       "versions": [
+        {
+          "version": "1.0.12",
+          "buildVersion": "13",
+          "date": "2026-12-29T21:57:33Z",
+          "localizedDescription": "Nuevo icono de la app con monograma S + nota musical diseñado en Icon Composer, con relieve, brillo y variantes claro, oscuro, tintado y clear. Ajustes rediseñados por secciones: Telegram con perfil y foto, Reproductor con transición entre canciones En plano o Fundido, Almacenamiento, Descargas y Acerca de. Interfaz en español e inglés neutro con cambio de idioma en vivo. Biblioteca más fluida: las canciones se cargan de forma incremental en páginas de 80, las listas usan renderizado lazy y Artistas incorpora un índice alfabético tipo Contactos con encabezados fijos. La pestaña activa y los controles usan el morado de Sonora. Gestor de almacenamiento renovado: cerrar con X glass, selector de categorías sin tarjeta, borrado deslizando o por selección múltiple con barra glass y papelera roja, y menú de tres puntos con iconos blancos y destructivo en rojo. Se corrigieron las transiciones y el rendimiento general de la navegación.",
+          "downloadURL": "https://github.com/andyechc/apps/releases/latest/download/Sonora-unsigned.ipa",
+          "size": 36802984,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.11",
           "buildVersion": "12",
@@ -96,6 +105,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Sonora 1.0.12: nuevo icono, biblioteca fluida e índice de artistas",
+      "identifier": "sonora-1-0-12",
+      "caption": "Nuevo icono S + nota musical diseñado en Icon Composer, interfaz en español e inglés, ajustes por secciones y biblioteca más fluida con carga incremental de canciones e índice alfabético en Artistas. El gestor de almacenamiento renueva su diseño y se corrige el rendimiento de la navegación.",
+      "date": "2026-12-29T21:57:33Z",
+      "tintColor": "#346C6E",
+      "imageURL": "https://andyechc.is-a.dev/apps/assets/screenshots/sonora-v3/sonora-01-reproductor.png",
+      "url": "https://andyechc.is-a.dev/apps/#sonora",
+      "appID": "com.andyechc.sonora"
+    },
     {
       "title": "Sonora 1.0.11: ajustes por secciones, perfil de Telegram y preferencias",
       "identifier": "sonora-1-0-11",
