@@ -2,15 +2,16 @@
   "name": "andyechc",
   "identifier": "com.andyechc.apps.source",
   "subtitle": "Apps hechas a mano para mi iPhone.",
-  "description": "Source personal de AltStore con todas mis apps: Sonora, mi reproductor de música con descargas reales por Telegram; Air Sound, que lleva el audio de mi Mac al iPhone por Wi-Fi local; y BatMonitor, para leer tu batería BMS por Bluetooth. Sin nube, sin cuentas, sin relleno.",
+  "description": "Source personal de AltStore con todas mis apps: Sonora, mi reproductor de música con descargas reales por Telegram; Air Sound, que lleva el audio de mi Mac al iPhone por Wi-Fi local; BatMonitor, para leer tu batería BMS por Bluetooth; y GCM, tu billetera de tarjetas de regalo con verificación automática. Sin nube, sin cuentas, sin relleno.",
   "iconURL": "https://andyechc.is-a.dev/apps/assets/source-icon-v3.png",
-  "headerURL": "https://andyechc.is-a.dev/apps/assets/source-header-v3.png",
+  "headerURL": "https://andyechc.is-a.dev/apps/assets/source-header-v4.png",
   "website": "https://andyechc.is-a.dev/apps/",
   "tintColor": "#346C6E",
   "featuredApps": [
     "com.andyechc.sonora",
     "com.andyechc.airsound.ios",
-    "com.andyechc.batmonitor"
+    "com.andyechc.batmonitor",
+    "com.andyechc.gcm"
   ],
   "apps": [
     {
@@ -111,9 +112,48 @@
           "minOSVersion": "26.0"
         }
       ]
+    },
+    {
+      "name": "GCM Gift Card Manager",
+      "bundleIdentifier": "com.andyechc.gcm",
+      "developerName": "andyechc",
+      "subtitle": "Tus tarjetas de regalo, en orden.",
+      "localizedDescription": "GCM es tu billetera local de tarjetas de regalo Visa y Mastercard, hecha para iPhone. Reuní saldo, movimientos e historial en un solo lugar y tené los datos de cada tarjeta a mano, cifrados en el Llavero de iOS. Sin cuentas, sin nube y sin analítica.\n\nPegá el enlace de revisión que llega por correo y GCM abre la página en un WKWebView real en el dispositivo: intercepta las respuestas, extrae saldo, movimientos, monto inicial, últimos 4, vencimiento y titular, y actualiza la tarjeta. Incluye conectores para Vanilla Gift y PerfectGift, además de un extractor genérico que te pide confirmar los datos. Si el portal pide la tarjeta, un código, inicio de sesión o una verificación extra, GCM completa el formulario con tus datos guardados o abre el modo interactivo.\n\nCada tarjeta se dibuja a código con arte procedural que combina la marca (Visa o Mastercard), el proveedor y el color que elegís vos; nada de fotos. La interfaz usa Liquid Glass nativo, está en español e inglés y se adapta al modo claro y oscuro.\n\nTodo queda en tu iPhone: los enlaces y datos sensibles se guardan cifrados en el Llavero, el bloqueo de la app usa Face ID, Touch ID o código, y la exportación JSON excluye secretos. GCM no está afiliada a Visa, Mastercard ni a ningún emisor.",
+      "iconURL": "https://andyechc.is-a.dev/apps/assets/gcm-icon.png",
+      "tintColor": "#343DE0",
+      "category": "finance",
+      "screenshots": [
+        "https://andyechc.is-a.dev/apps/assets/screenshots/gcm-v1/gcm-01-inicio.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/gcm-v1/gcm-02-detalle.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/gcm-v1/gcm-03-color.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/gcm-v1/gcm-04-movimientos.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/gcm-v1/gcm-05-verificacion.png",
+        "https://andyechc.is-a.dev/apps/assets/screenshots/gcm-v1/gcm-06-ajustes.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-31T23:15:23Z",
+          "localizedDescription": "Primera versión. Billetera local de tarjetas de regalo Visa y Mastercard con saldo, movimientos e historial; verificación en el dispositivo con WKWebView y conectores para Vanilla Gift y PerfectGift; extractor genérico con confirmación; datos sensibles cifrados en el Llavero; bloqueo de app; exportación JSON sin secretos; arte procedural hecho a código según marca, proveedor y color elegido; interfaz Liquid Glass en español e inglés.",
+          "downloadURL": "https://github.com/andyechc/apps/releases/download/gcm-v1.0/GCM-unsigned.ipa",
+          "size": 7728122,
+          "minOSVersion": "26.0"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "GCM llega a AltStore",
+      "identifier": "gcm-1-0",
+      "caption": "Billetera local de tarjetas de regalo Visa y Mastercard: saldo, movimientos e historial, verificación automática desde el enlace de revisión con Vanilla Gift y PerfectGift, arte procedural por marca, proveedor y color elegido, y datos sensibles cifrados en el Llavero. Sin cuentas ni nube.",
+      "date": "2026-12-31T23:15:23Z",
+      "tintColor": "#346C6E",
+      "imageURL": "https://andyechc.is-a.dev/apps/assets/screenshots/gcm-v1/gcm-01-inicio.png",
+      "url": "https://andyechc.is-a.dev/apps/#gcm",
+      "appID": "com.andyechc.gcm"
+    },
     {
       "title": "Sonora 1.0.13: borrar canciones, ir al artista o álbum y reproductor al instante",
       "identifier": "sonora-1-0-13",
